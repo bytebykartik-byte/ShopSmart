@@ -1,0 +1,97 @@
+SHOPSMART FULL REPORT
+
+======================================================================
+ SALES SUMMARY
+======================================================================
+ Period           : 2026-09-01 to 2026-11-29 (90 days)
+ Products tracked : 30
+ Units sold       : 11354
+ Total revenue    : Rs 763198.00
+ Avg daily revenue: Rs 8479.98
+
+ Revenue by category:
+   Grocery            442181.00   ( 57.9%)
+   Dairy               75454.00   (  9.9%)
+   Snacks              57976.00   (  7.6%)
+   Personal Care       56750.00   (  7.4%)
+   Beverages           55560.00   (  7.3%)
+   Household           55137.00   (  7.2%)
+   Stationery          20140.00   (  2.6%)
+
+======================================================================
+ TOP 10 BEST SELLING PRODUCTS (by revenue)  [Min-Heap]
+======================================================================
+ #   Product                        Units  Revenue (Rs)
+----------------------------------------------------------------------
+ 1   Basmati Rice 5kg                 279     172980.00
+ 2   Aashirvaad Atta 10kg             222     106560.00
+ 3   Tea Powder 500g                  199      51740.00
+ 4   Sunflower Oil 1L                 285      41325.00
+ 5   Amul Milk 1L                     622      41052.00
+ 6   Toor Dal 1kg                     221      35360.00
+ 7   Surf Excel 1kg                   201      26130.00
+ 8   Head & Shoulders                 129      24510.00
+ 9   Sugar 1kg                        441      21168.00
+ 10  Colgate Toothpaste               220      20900.00
+
+======================================================================
+ BOTTOM 5 SLOW-MOVING PRODUCTS  [Merge Sort]
+======================================================================
+ Candles Pack                     104 units     3120.00 Rs
+ Matchbox                        1434 units     4302.00 Rs
+ Vim Dishwash                     219 units     8760.00 Rs
+ Curd 400g                        221 units     8840.00 Rs
+ Kurkure                          450 units     9000.00 Rs
+
+======================================================================
+ ABC ANALYSIS (Pareto principle)
+======================================================================
+ Class A: 9 products -> 68.2% of revenue (never run out of these!)
+ Class B: 11 products -> 20.4% of revenue (stock normally)
+ Class C: 10 products -> 11.4% of revenue (keep minimum stock)
+
+ Class A products: Basmati Rice 5kg; Aashirvaad Atta 10kg; Tea Powder 500g; Sunflower Oil 1L; Amul Milk 1L; Toor Dal 1kg; Surf Excel 1kg; Head & Shoulders; Sugar 1kg; 
+
+======================================================================
+ STOCK ALERTS (predicted days of stock left)
+======================================================================
+ Product                  Stock   Avg/day Days left   ABC     Status
+----------------------------------------------------------------------
+ Head & Shoulders             2       1.4       1.4     A   CRITICAL
+ Candles Pack                 2       1.2       1.7     C   CRITICAL
+ Notebook                     4       2.3       1.7     C   CRITICAL
+ Tea Powder 500g              4       2.2       1.8     A   CRITICAL
+ Toor Dal 1kg                 5       2.5       2.0     A   CRITICAL
+ Vim Dishwash                 5       2.4       2.1     C   CRITICAL
+ Dettol Soap                  6       2.8       2.1     B   CRITICAL
+ Red Bull                     4       1.3       3.1     B    REORDER
+ Pen Pack                     7       1.8       3.8     C    REORDER
+ Harpic Cleaner               6       1.5       4.0     B    REORDER
+ Amul Milk 1L                33       6.9       4.8     A    REORDER
+ Surf Excel 1kg              11       2.2       4.9     A    REORDER
+ Coca-Cola 750ml             22       4.4       5.0     B    REORDER
+ Sugar 1kg                   25       4.9       5.1     A    REORDER
+ Basmati Rice 5kg            16       3.1       5.2     A    REORDER
+ Amul Butter 100g            12       2.2       5.6     C    REORDER
+ Curd 400g                   14       2.5       5.7     C    REORDER
+
+ Suggested order quantity = (avg daily sales x 14 days) - current stock
+ Suggested orders:
+   Head & Shoulders           order about 18 units
+   Candles Pack               order about 14 units
+   Notebook                   order about 28 units
+   Tea Powder 500g            order about 27 units
+   Toor Dal 1kg               order about 29 units
+   Vim Dishwash               order about 29 units
+   Dettol Soap                order about 33 units
+   Red Bull                   order about 14 units
+   Pen Pack                   order about 19 units
+   Harpic Cleaner             order about 15 units
+   Amul Milk 1L               order about 64 units
+   Surf Excel 1kg             order about 20 units
+   Coca-Cola 750ml            order about 40 units
+   Sugar 1kg                  order about 44 units
+   Basmati Rice 5kg           order about 27 units
+   Amul Butter 100g           order about 18 units
+   Curd 400g                  order about 20 units
+

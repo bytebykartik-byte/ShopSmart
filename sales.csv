@@ -1,0 +1,2306 @@
+date,product,category,quantity,unit_price
+2026-09-01,Basmati Rice 5kg,Grocery,5,620
+2026-09-01,Aashirvaad Atta 10kg,Grocery,5,480
+2026-09-01,Toor Dal 1kg,Grocery,2,160
+2026-09-01,Sunflower Oil 1L,Grocery,4,145
+2026-09-01,Sugar 1kg,Grocery,3,48
+2026-09-01,Tata Salt 1kg,Grocery,6,28
+2026-09-01,Tea Powder 500g,Grocery,2,260
+2026-09-01,Maggi Noodles Pack,Snacks,7,14
+2026-09-01,Lays Chips,Snacks,12,20
+2026-09-01,Parle-G Biscuit,Snacks,9,10
+2026-09-01,Kurkure,Snacks,7,20
+2026-09-01,Amul Milk 1L,Dairy,4,66
+2026-09-01,Amul Butter 100g,Dairy,1,58
+2026-09-01,Paneer 200g,Dairy,4,90
+2026-09-01,Curd 400g,Dairy,1,40
+2026-09-01,Coca-Cola 750ml,Beverages,2,40
+2026-09-01,Frooti 600ml,Beverages,5,35
+2026-09-01,Bisleri Water 1L,Beverages,9,20
+2026-09-01,Red Bull,Beverages,1,125
+2026-09-01,Dettol Soap,Personal Care,6,45
+2026-09-01,Colgate Toothpaste,Personal Care,3,95
+2026-09-01,Head & Shoulders,Personal Care,1,190
+2026-09-01,Surf Excel 1kg,Household,1,130
+2026-09-01,Vim Dishwash,Household,2,40
+2026-09-01,Harpic Cleaner,Household,1,95
+2026-09-01,Notebook,Stationery,1,50
+2026-09-01,Pen Pack,Stationery,2,60
+2026-09-01,Candles Pack,Household,1,30
+2026-09-01,Matchbox,Household,17,3
+2026-09-02,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-02,Toor Dal 1kg,Grocery,1,160
+2026-09-02,Sunflower Oil 1L,Grocery,1,145
+2026-09-02,Sugar 1kg,Grocery,8,48
+2026-09-02,Tata Salt 1kg,Grocery,4,28
+2026-09-02,Tea Powder 500g,Grocery,1,260
+2026-09-02,Lays Chips,Snacks,1,20
+2026-09-02,Parle-G Biscuit,Snacks,5,10
+2026-09-02,Good Day Biscuit,Snacks,7,30
+2026-09-02,Kurkure,Snacks,6,20
+2026-09-02,Amul Milk 1L,Dairy,8,66
+2026-09-02,Amul Butter 100g,Dairy,3,58
+2026-09-02,Paneer 200g,Dairy,2,90
+2026-09-02,Coca-Cola 750ml,Beverages,1,40
+2026-09-02,Bisleri Water 1L,Beverages,10,20
+2026-09-02,Dettol Soap,Personal Care,1,45
+2026-09-02,Surf Excel 1kg,Household,3,130
+2026-09-02,Vim Dishwash,Household,3,40
+2026-09-02,Harpic Cleaner,Household,2,95
+2026-09-02,Notebook,Stationery,2,50
+2026-09-02,Pen Pack,Stationery,1,60
+2026-09-02,Candles Pack,Household,1,30
+2026-09-02,Matchbox,Household,8,3
+2026-09-03,Basmati Rice 5kg,Grocery,1,620
+2026-09-03,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-03,Sunflower Oil 1L,Grocery,6,145
+2026-09-03,Sugar 1kg,Grocery,1,48
+2026-09-03,Tata Salt 1kg,Grocery,9,28
+2026-09-03,Tea Powder 500g,Grocery,3,260
+2026-09-03,Maggi Noodles Pack,Snacks,10,14
+2026-09-03,Lays Chips,Snacks,9,20
+2026-09-03,Parle-G Biscuit,Snacks,15,10
+2026-09-03,Good Day Biscuit,Snacks,5,30
+2026-09-03,Kurkure,Snacks,12,20
+2026-09-03,Amul Milk 1L,Dairy,7,66
+2026-09-03,Amul Butter 100g,Dairy,2,58
+2026-09-03,Paneer 200g,Dairy,3,90
+2026-09-03,Curd 400g,Dairy,6,40
+2026-09-03,Coca-Cola 750ml,Beverages,1,40
+2026-09-03,Frooti 600ml,Beverages,5,35
+2026-09-03,Bisleri Water 1L,Beverages,9,20
+2026-09-03,Red Bull,Beverages,1,125
+2026-09-03,Dettol Soap,Personal Care,2,45
+2026-09-03,Head & Shoulders,Personal Care,2,190
+2026-09-03,Surf Excel 1kg,Household,4,130
+2026-09-03,Vim Dishwash,Household,7,40
+2026-09-03,Harpic Cleaner,Household,1,95
+2026-09-03,Notebook,Stationery,1,50
+2026-09-03,Pen Pack,Stationery,2,60
+2026-09-03,Candles Pack,Household,1,30
+2026-09-03,Matchbox,Household,9,3
+2026-09-04,Basmati Rice 5kg,Grocery,7,620
+2026-09-04,Aashirvaad Atta 10kg,Grocery,2,480
+2026-09-04,Toor Dal 1kg,Grocery,2,160
+2026-09-04,Sunflower Oil 1L,Grocery,1,145
+2026-09-04,Sugar 1kg,Grocery,5,48
+2026-09-04,Tata Salt 1kg,Grocery,5,28
+2026-09-04,Tea Powder 500g,Grocery,1,260
+2026-09-04,Maggi Noodles Pack,Snacks,1,14
+2026-09-04,Kurkure,Snacks,6,20
+2026-09-04,Amul Milk 1L,Dairy,9,66
+2026-09-04,Amul Butter 100g,Dairy,1,58
+2026-09-04,Paneer 200g,Dairy,1,90
+2026-09-04,Curd 400g,Dairy,1,40
+2026-09-04,Coca-Cola 750ml,Beverages,1,40
+2026-09-04,Frooti 600ml,Beverages,8,35
+2026-09-04,Bisleri Water 1L,Beverages,4,20
+2026-09-04,Red Bull,Beverages,1,125
+2026-09-04,Dettol Soap,Personal Care,7,45
+2026-09-04,Colgate Toothpaste,Personal Care,4,95
+2026-09-04,Head & Shoulders,Personal Care,1,190
+2026-09-04,Vim Dishwash,Household,3,40
+2026-09-04,Harpic Cleaner,Household,1,95
+2026-09-04,Pen Pack,Stationery,3,60
+2026-09-04,Matchbox,Household,28,3
+2026-09-05,Basmati Rice 5kg,Grocery,3,620
+2026-09-05,Aashirvaad Atta 10kg,Grocery,3,480
+2026-09-05,Sunflower Oil 1L,Grocery,2,145
+2026-09-05,Sugar 1kg,Grocery,4,48
+2026-09-05,Tea Powder 500g,Grocery,3,260
+2026-09-05,Maggi Noodles Pack,Snacks,17,14
+2026-09-05,Lays Chips,Snacks,6,20
+2026-09-05,Parle-G Biscuit,Snacks,14,10
+2026-09-05,Good Day Biscuit,Snacks,10,30
+2026-09-05,Kurkure,Snacks,6,20
+2026-09-05,Amul Milk 1L,Dairy,12,66
+2026-09-05,Paneer 200g,Dairy,2,90
+2026-09-05,Curd 400g,Dairy,3,40
+2026-09-05,Coca-Cola 750ml,Beverages,6,40
+2026-09-05,Frooti 600ml,Beverages,11,35
+2026-09-05,Bisleri Water 1L,Beverages,11,20
+2026-09-05,Red Bull,Beverages,2,125
+2026-09-05,Dettol Soap,Personal Care,2,45
+2026-09-05,Colgate Toothpaste,Personal Care,2,95
+2026-09-05,Head & Shoulders,Personal Care,2,190
+2026-09-05,Surf Excel 1kg,Household,3,130
+2026-09-05,Vim Dishwash,Household,6,40
+2026-09-05,Harpic Cleaner,Household,2,95
+2026-09-05,Pen Pack,Stationery,2,60
+2026-09-05,Candles Pack,Household,2,30
+2026-09-05,Matchbox,Household,21,3
+2026-09-06,Basmati Rice 5kg,Grocery,2,620
+2026-09-06,Toor Dal 1kg,Grocery,3,160
+2026-09-06,Tata Salt 1kg,Grocery,2,28
+2026-09-06,Tea Powder 500g,Grocery,2,260
+2026-09-06,Maggi Noodles Pack,Snacks,17,14
+2026-09-06,Lays Chips,Snacks,14,20
+2026-09-06,Parle-G Biscuit,Snacks,27,10
+2026-09-06,Good Day Biscuit,Snacks,8,30
+2026-09-06,Amul Milk 1L,Dairy,7,66
+2026-09-06,Amul Butter 100g,Dairy,2,58
+2026-09-06,Coca-Cola 750ml,Beverages,10,40
+2026-09-06,Frooti 600ml,Beverages,4,35
+2026-09-06,Red Bull,Beverages,2,125
+2026-09-06,Dettol Soap,Personal Care,7,45
+2026-09-06,Colgate Toothpaste,Personal Care,4,95
+2026-09-06,Head & Shoulders,Personal Care,3,190
+2026-09-06,Surf Excel 1kg,Household,2,130
+2026-09-06,Vim Dishwash,Household,3,40
+2026-09-06,Harpic Cleaner,Household,2,95
+2026-09-06,Notebook,Stationery,2,50
+2026-09-06,Candles Pack,Household,2,30
+2026-09-06,Matchbox,Household,21,3
+2026-09-07,Basmati Rice 5kg,Grocery,3,620
+2026-09-07,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-07,Toor Dal 1kg,Grocery,5,160
+2026-09-07,Sunflower Oil 1L,Grocery,1,145
+2026-09-07,Sugar 1kg,Grocery,8,48
+2026-09-07,Tata Salt 1kg,Grocery,3,28
+2026-09-07,Tea Powder 500g,Grocery,4,260
+2026-09-07,Maggi Noodles Pack,Snacks,12,14
+2026-09-07,Lays Chips,Snacks,12,20
+2026-09-07,Parle-G Biscuit,Snacks,9,10
+2026-09-07,Good Day Biscuit,Snacks,5,30
+2026-09-07,Amul Milk 1L,Dairy,5,66
+2026-09-07,Amul Butter 100g,Dairy,1,58
+2026-09-07,Paneer 200g,Dairy,1,90
+2026-09-07,Curd 400g,Dairy,1,40
+2026-09-07,Coca-Cola 750ml,Beverages,4,40
+2026-09-07,Frooti 600ml,Beverages,5,35
+2026-09-07,Bisleri Water 1L,Beverages,9,20
+2026-09-07,Red Bull,Beverages,1,125
+2026-09-07,Dettol Soap,Personal Care,1,45
+2026-09-07,Colgate Toothpaste,Personal Care,2,95
+2026-09-07,Head & Shoulders,Personal Care,1,190
+2026-09-07,Surf Excel 1kg,Household,2,130
+2026-09-07,Vim Dishwash,Household,1,40
+2026-09-07,Harpic Cleaner,Household,1,95
+2026-09-07,Notebook,Stationery,1,50
+2026-09-07,Pen Pack,Stationery,1,60
+2026-09-07,Candles Pack,Household,1,30
+2026-09-07,Matchbox,Household,8,3
+2026-09-08,Basmati Rice 5kg,Grocery,1,620
+2026-09-08,Aashirvaad Atta 10kg,Grocery,2,480
+2026-09-08,Toor Dal 1kg,Grocery,1,160
+2026-09-08,Sunflower Oil 1L,Grocery,4,145
+2026-09-08,Sugar 1kg,Grocery,5,48
+2026-09-08,Tata Salt 1kg,Grocery,5,28
+2026-09-08,Tea Powder 500g,Grocery,3,260
+2026-09-08,Maggi Noodles Pack,Snacks,15,14
+2026-09-08,Lays Chips,Snacks,3,20
+2026-09-08,Parle-G Biscuit,Snacks,10,10
+2026-09-08,Good Day Biscuit,Snacks,8,30
+2026-09-08,Kurkure,Snacks,5,20
+2026-09-08,Amul Butter 100g,Dairy,7,58
+2026-09-08,Paneer 200g,Dairy,3,90
+2026-09-08,Curd 400g,Dairy,2,40
+2026-09-08,Coca-Cola 750ml,Beverages,2,40
+2026-09-08,Frooti 600ml,Beverages,6,35
+2026-09-08,Bisleri Water 1L,Beverages,7,20
+2026-09-08,Red Bull,Beverages,1,125
+2026-09-08,Dettol Soap,Personal Care,2,45
+2026-09-08,Colgate Toothpaste,Personal Care,2,95
+2026-09-08,Head & Shoulders,Personal Care,1,190
+2026-09-08,Surf Excel 1kg,Household,4,130
+2026-09-08,Vim Dishwash,Household,1,40
+2026-09-08,Notebook,Stationery,1,50
+2026-09-08,Pen Pack,Stationery,2,60
+2026-09-08,Candles Pack,Household,1,30
+2026-09-08,Matchbox,Household,30,3
+2026-09-09,Aashirvaad Atta 10kg,Grocery,4,480
+2026-09-09,Toor Dal 1kg,Grocery,2,160
+2026-09-09,Sunflower Oil 1L,Grocery,2,145
+2026-09-09,Sugar 1kg,Grocery,7,48
+2026-09-09,Tata Salt 1kg,Grocery,1,28
+2026-09-09,Tea Powder 500g,Grocery,4,260
+2026-09-09,Maggi Noodles Pack,Snacks,5,14
+2026-09-09,Lays Chips,Snacks,9,20
+2026-09-09,Parle-G Biscuit,Snacks,13,10
+2026-09-09,Good Day Biscuit,Snacks,6,30
+2026-09-09,Kurkure,Snacks,2,20
+2026-09-09,Amul Milk 1L,Dairy,4,66
+2026-09-09,Amul Butter 100g,Dairy,1,58
+2026-09-09,Paneer 200g,Dairy,1,90
+2026-09-09,Curd 400g,Dairy,1,40
+2026-09-09,Coca-Cola 750ml,Beverages,8,40
+2026-09-09,Frooti 600ml,Beverages,5,35
+2026-09-09,Bisleri Water 1L,Beverages,7,20
+2026-09-09,Red Bull,Beverages,2,125
+2026-09-09,Dettol Soap,Personal Care,6,45
+2026-09-09,Colgate Toothpaste,Personal Care,2,95
+2026-09-09,Head & Shoulders,Personal Care,1,190
+2026-09-09,Surf Excel 1kg,Household,1,130
+2026-09-09,Vim Dishwash,Household,3,40
+2026-09-09,Harpic Cleaner,Household,1,95
+2026-09-09,Notebook,Stationery,1,50
+2026-09-09,Pen Pack,Stationery,3,60
+2026-09-09,Candles Pack,Household,1,30
+2026-09-09,Matchbox,Household,28,3
+2026-09-10,Basmati Rice 5kg,Grocery,2,620
+2026-09-10,Aashirvaad Atta 10kg,Grocery,5,480
+2026-09-10,Toor Dal 1kg,Grocery,5,160
+2026-09-10,Sunflower Oil 1L,Grocery,7,145
+2026-09-10,Tea Powder 500g,Grocery,1,260
+2026-09-10,Lays Chips,Snacks,9,20
+2026-09-10,Parle-G Biscuit,Snacks,16,10
+2026-09-10,Good Day Biscuit,Snacks,12,30
+2026-09-10,Kurkure,Snacks,8,20
+2026-09-10,Amul Butter 100g,Dairy,4,58
+2026-09-10,Paneer 200g,Dairy,1,90
+2026-09-10,Curd 400g,Dairy,2,40
+2026-09-10,Coca-Cola 750ml,Beverages,7,40
+2026-09-10,Frooti 600ml,Beverages,2,35
+2026-09-10,Bisleri Water 1L,Beverages,3,20
+2026-09-10,Red Bull,Beverages,1,125
+2026-09-10,Dettol Soap,Personal Care,2,45
+2026-09-10,Colgate Toothpaste,Personal Care,3,95
+2026-09-10,Head & Shoulders,Personal Care,1,190
+2026-09-10,Surf Excel 1kg,Household,1,130
+2026-09-10,Harpic Cleaner,Household,2,95
+2026-09-10,Notebook,Stationery,1,50
+2026-09-10,Pen Pack,Stationery,3,60
+2026-09-10,Candles Pack,Household,1,30
+2026-09-10,Matchbox,Household,16,3
+2026-09-11,Basmati Rice 5kg,Grocery,4,620
+2026-09-11,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-11,Toor Dal 1kg,Grocery,7,160
+2026-09-11,Sunflower Oil 1L,Grocery,2,145
+2026-09-11,Sugar 1kg,Grocery,4,48
+2026-09-11,Maggi Noodles Pack,Snacks,2,14
+2026-09-11,Parle-G Biscuit,Snacks,2,10
+2026-09-11,Good Day Biscuit,Snacks,9,30
+2026-09-11,Kurkure,Snacks,7,20
+2026-09-11,Amul Milk 1L,Dairy,4,66
+2026-09-11,Amul Butter 100g,Dairy,1,58
+2026-09-11,Curd 400g,Dairy,1,40
+2026-09-11,Coca-Cola 750ml,Beverages,5,40
+2026-09-11,Frooti 600ml,Beverages,6,35
+2026-09-11,Bisleri Water 1L,Beverages,7,20
+2026-09-11,Red Bull,Beverages,1,125
+2026-09-11,Dettol Soap,Personal Care,2,45
+2026-09-11,Colgate Toothpaste,Personal Care,3,95
+2026-09-11,Head & Shoulders,Personal Care,3,190
+2026-09-11,Surf Excel 1kg,Household,7,130
+2026-09-11,Vim Dishwash,Household,1,40
+2026-09-11,Harpic Cleaner,Household,1,95
+2026-09-11,Notebook,Stationery,2,50
+2026-09-11,Pen Pack,Stationery,1,60
+2026-09-11,Candles Pack,Household,1,30
+2026-09-12,Basmati Rice 5kg,Grocery,2,620
+2026-09-12,Aashirvaad Atta 10kg,Grocery,6,480
+2026-09-12,Toor Dal 1kg,Grocery,3,160
+2026-09-12,Sunflower Oil 1L,Grocery,6,145
+2026-09-12,Tata Salt 1kg,Grocery,2,28
+2026-09-12,Maggi Noodles Pack,Snacks,12,14
+2026-09-12,Lays Chips,Snacks,10,20
+2026-09-12,Parle-G Biscuit,Snacks,24,10
+2026-09-12,Kurkure,Snacks,8,20
+2026-09-12,Amul Milk 1L,Dairy,8,66
+2026-09-12,Amul Butter 100g,Dairy,6,58
+2026-09-12,Paneer 200g,Dairy,2,90
+2026-09-12,Curd 400g,Dairy,2,40
+2026-09-12,Coca-Cola 750ml,Beverages,11,40
+2026-09-12,Red Bull,Beverages,2,125
+2026-09-12,Dettol Soap,Personal Care,6,45
+2026-09-12,Colgate Toothpaste,Personal Care,7,95
+2026-09-12,Head & Shoulders,Personal Care,2,190
+2026-09-12,Surf Excel 1kg,Household,2,130
+2026-09-12,Vim Dishwash,Household,4,40
+2026-09-12,Harpic Cleaner,Household,2,95
+2026-09-12,Notebook,Stationery,8,50
+2026-09-12,Pen Pack,Stationery,3,60
+2026-09-12,Candles Pack,Household,2,30
+2026-09-12,Matchbox,Household,24,3
+2026-09-13,Basmati Rice 5kg,Grocery,4,620
+2026-09-13,Aashirvaad Atta 10kg,Grocery,2,480
+2026-09-13,Toor Dal 1kg,Grocery,4,160
+2026-09-13,Sunflower Oil 1L,Grocery,3,145
+2026-09-13,Tata Salt 1kg,Grocery,12,28
+2026-09-13,Maggi Noodles Pack,Snacks,14,14
+2026-09-13,Parle-G Biscuit,Snacks,21,10
+2026-09-13,Good Day Biscuit,Snacks,11,30
+2026-09-13,Kurkure,Snacks,8,20
+2026-09-13,Amul Milk 1L,Dairy,8,66
+2026-09-13,Paneer 200g,Dairy,6,90
+2026-09-13,Curd 400g,Dairy,2,40
+2026-09-13,Coca-Cola 750ml,Beverages,10,40
+2026-09-13,Frooti 600ml,Beverages,7,35
+2026-09-13,Bisleri Water 1L,Beverages,2,20
+2026-09-13,Red Bull,Beverages,2,125
+2026-09-13,Dettol Soap,Personal Care,3,45
+2026-09-13,Colgate Toothpaste,Personal Care,4,95
+2026-09-13,Head & Shoulders,Personal Care,4,190
+2026-09-13,Vim Dishwash,Household,4,40
+2026-09-13,Harpic Cleaner,Household,3,95
+2026-09-13,Notebook,Stationery,4,50
+2026-09-13,Pen Pack,Stationery,2,60
+2026-09-13,Candles Pack,Household,2,30
+2026-09-13,Matchbox,Household,20,3
+2026-09-14,Basmati Rice 5kg,Grocery,1,620
+2026-09-14,Toor Dal 1kg,Grocery,5,160
+2026-09-14,Tata Salt 1kg,Grocery,8,28
+2026-09-14,Tea Powder 500g,Grocery,6,260
+2026-09-14,Maggi Noodles Pack,Snacks,7,14
+2026-09-14,Lays Chips,Snacks,4,20
+2026-09-14,Parle-G Biscuit,Snacks,12,10
+2026-09-14,Good Day Biscuit,Snacks,5,30
+2026-09-14,Kurkure,Snacks,7,20
+2026-09-14,Amul Butter 100g,Dairy,2,58
+2026-09-14,Paneer 200g,Dairy,3,90
+2026-09-14,Curd 400g,Dairy,1,40
+2026-09-14,Coca-Cola 750ml,Beverages,1,40
+2026-09-14,Bisleri Water 1L,Beverages,9,20
+2026-09-14,Red Bull,Beverages,1,125
+2026-09-14,Dettol Soap,Personal Care,2,45
+2026-09-14,Colgate Toothpaste,Personal Care,2,95
+2026-09-14,Head & Shoulders,Personal Care,1,190
+2026-09-14,Surf Excel 1kg,Household,3,130
+2026-09-14,Vim Dishwash,Household,2,40
+2026-09-14,Notebook,Stationery,1,50
+2026-09-14,Pen Pack,Stationery,5,60
+2026-09-14,Candles Pack,Household,1,30
+2026-09-14,Matchbox,Household,10,3
+2026-09-15,Basmati Rice 5kg,Grocery,3,620
+2026-09-15,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-15,Sunflower Oil 1L,Grocery,4,145
+2026-09-15,Tea Powder 500g,Grocery,4,260
+2026-09-15,Maggi Noodles Pack,Snacks,4,14
+2026-09-15,Parle-G Biscuit,Snacks,15,10
+2026-09-15,Good Day Biscuit,Snacks,4,30
+2026-09-15,Kurkure,Snacks,1,20
+2026-09-15,Amul Milk 1L,Dairy,5,66
+2026-09-15,Amul Butter 100g,Dairy,4,58
+2026-09-15,Paneer 200g,Dairy,2,90
+2026-09-15,Curd 400g,Dairy,3,40
+2026-09-15,Coca-Cola 750ml,Beverages,5,40
+2026-09-15,Frooti 600ml,Beverages,4,35
+2026-09-15,Bisleri Water 1L,Beverages,17,20
+2026-09-15,Dettol Soap,Personal Care,2,45
+2026-09-15,Colgate Toothpaste,Personal Care,4,95
+2026-09-15,Head & Shoulders,Personal Care,1,190
+2026-09-15,Surf Excel 1kg,Household,2,130
+2026-09-15,Vim Dishwash,Household,5,40
+2026-09-15,Harpic Cleaner,Household,1,95
+2026-09-15,Notebook,Stationery,1,50
+2026-09-15,Pen Pack,Stationery,2,60
+2026-09-15,Candles Pack,Household,1,30
+2026-09-15,Matchbox,Household,16,3
+2026-09-16,Basmati Rice 5kg,Grocery,1,620
+2026-09-16,Aashirvaad Atta 10kg,Grocery,5,480
+2026-09-16,Toor Dal 1kg,Grocery,5,160
+2026-09-16,Sunflower Oil 1L,Grocery,1,145
+2026-09-16,Sugar 1kg,Grocery,10,48
+2026-09-16,Tata Salt 1kg,Grocery,7,28
+2026-09-16,Maggi Noodles Pack,Snacks,3,14
+2026-09-16,Lays Chips,Snacks,10,20
+2026-09-16,Good Day Biscuit,Snacks,1,30
+2026-09-16,Kurkure,Snacks,7,20
+2026-09-16,Amul Butter 100g,Dairy,3,58
+2026-09-16,Curd 400g,Dairy,4,40
+2026-09-16,Coca-Cola 750ml,Beverages,2,40
+2026-09-16,Frooti 600ml,Beverages,5,35
+2026-09-16,Bisleri Water 1L,Beverages,7,20
+2026-09-16,Red Bull,Beverages,1,125
+2026-09-16,Dettol Soap,Personal Care,5,45
+2026-09-16,Colgate Toothpaste,Personal Care,2,95
+2026-09-16,Head & Shoulders,Personal Care,2,190
+2026-09-16,Surf Excel 1kg,Household,4,130
+2026-09-16,Vim Dishwash,Household,3,40
+2026-09-16,Harpic Cleaner,Household,1,95
+2026-09-16,Notebook,Stationery,3,50
+2026-09-16,Pen Pack,Stationery,2,60
+2026-09-16,Candles Pack,Household,1,30
+2026-09-16,Matchbox,Household,14,3
+2026-09-17,Basmati Rice 5kg,Grocery,2,620
+2026-09-17,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-17,Toor Dal 1kg,Grocery,3,160
+2026-09-17,Sugar 1kg,Grocery,2,48
+2026-09-17,Tata Salt 1kg,Grocery,4,28
+2026-09-17,Lays Chips,Snacks,9,20
+2026-09-17,Parle-G Biscuit,Snacks,21,10
+2026-09-17,Good Day Biscuit,Snacks,7,30
+2026-09-17,Kurkure,Snacks,3,20
+2026-09-17,Amul Milk 1L,Dairy,9,66
+2026-09-17,Amul Butter 100g,Dairy,1,58
+2026-09-17,Paneer 200g,Dairy,1,90
+2026-09-17,Coca-Cola 750ml,Beverages,3,40
+2026-09-17,Frooti 600ml,Beverages,1,35
+2026-09-17,Bisleri Water 1L,Beverages,12,20
+2026-09-17,Red Bull,Beverages,1,125
+2026-09-17,Dettol Soap,Personal Care,2,45
+2026-09-17,Colgate Toothpaste,Personal Care,4,95
+2026-09-17,Head & Shoulders,Personal Care,1,190
+2026-09-17,Surf Excel 1kg,Household,7,130
+2026-09-17,Vim Dishwash,Household,1,40
+2026-09-17,Harpic Cleaner,Household,2,95
+2026-09-17,Pen Pack,Stationery,1,60
+2026-09-17,Candles Pack,Household,1,30
+2026-09-17,Matchbox,Household,28,3
+2026-09-18,Basmati Rice 5kg,Grocery,5,620
+2026-09-18,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-18,Toor Dal 1kg,Grocery,1,160
+2026-09-18,Sunflower Oil 1L,Grocery,5,145
+2026-09-18,Sugar 1kg,Grocery,5,48
+2026-09-18,Tea Powder 500g,Grocery,5,260
+2026-09-18,Maggi Noodles Pack,Snacks,10,14
+2026-09-18,Lays Chips,Snacks,6,20
+2026-09-18,Parle-G Biscuit,Snacks,6,10
+2026-09-18,Good Day Biscuit,Snacks,2,30
+2026-09-18,Kurkure,Snacks,1,20
+2026-09-18,Amul Milk 1L,Dairy,8,66
+2026-09-18,Amul Butter 100g,Dairy,1,58
+2026-09-18,Paneer 200g,Dairy,2,90
+2026-09-18,Curd 400g,Dairy,1,40
+2026-09-18,Coca-Cola 750ml,Beverages,4,40
+2026-09-18,Frooti 600ml,Beverages,2,35
+2026-09-18,Bisleri Water 1L,Beverages,9,20
+2026-09-18,Red Bull,Beverages,1,125
+2026-09-18,Dettol Soap,Personal Care,5,45
+2026-09-18,Colgate Toothpaste,Personal Care,1,95
+2026-09-18,Head & Shoulders,Personal Care,1,190
+2026-09-18,Surf Excel 1kg,Household,1,130
+2026-09-18,Vim Dishwash,Household,1,40
+2026-09-18,Harpic Cleaner,Household,1,95
+2026-09-18,Pen Pack,Stationery,1,60
+2026-09-19,Basmati Rice 5kg,Grocery,4,620
+2026-09-19,Toor Dal 1kg,Grocery,2,160
+2026-09-19,Tata Salt 1kg,Grocery,10,28
+2026-09-19,Tea Powder 500g,Grocery,2,260
+2026-09-19,Maggi Noodles Pack,Snacks,14,14
+2026-09-19,Parle-G Biscuit,Snacks,11,10
+2026-09-19,Good Day Biscuit,Snacks,10,30
+2026-09-19,Amul Milk 1L,Dairy,14,66
+2026-09-19,Amul Butter 100g,Dairy,2,58
+2026-09-19,Paneer 200g,Dairy,2,90
+2026-09-19,Curd 400g,Dairy,7,40
+2026-09-19,Coca-Cola 750ml,Beverages,14,40
+2026-09-19,Bisleri Water 1L,Beverages,11,20
+2026-09-19,Red Bull,Beverages,2,125
+2026-09-19,Dettol Soap,Personal Care,2,45
+2026-09-19,Colgate Toothpaste,Personal Care,7,95
+2026-09-19,Head & Shoulders,Personal Care,2,190
+2026-09-19,Vim Dishwash,Household,3,40
+2026-09-19,Harpic Cleaner,Household,2,95
+2026-09-19,Pen Pack,Stationery,2,60
+2026-09-19,Candles Pack,Household,2,30
+2026-09-19,Matchbox,Household,11,3
+2026-09-20,Basmati Rice 5kg,Grocery,10,620
+2026-09-20,Aashirvaad Atta 10kg,Grocery,6,480
+2026-09-20,Toor Dal 1kg,Grocery,7,160
+2026-09-20,Sunflower Oil 1L,Grocery,4,145
+2026-09-20,Sugar 1kg,Grocery,7,48
+2026-09-20,Tata Salt 1kg,Grocery,7,28
+2026-09-20,Tea Powder 500g,Grocery,2,260
+2026-09-20,Lays Chips,Snacks,12,20
+2026-09-20,Parle-G Biscuit,Snacks,15,10
+2026-09-20,Good Day Biscuit,Snacks,6,30
+2026-09-20,Kurkure,Snacks,11,20
+2026-09-20,Amul Milk 1L,Dairy,11,66
+2026-09-20,Amul Butter 100g,Dairy,2,58
+2026-09-20,Paneer 200g,Dairy,2,90
+2026-09-20,Curd 400g,Dairy,8,40
+2026-09-20,Coca-Cola 750ml,Beverages,12,40
+2026-09-20,Frooti 600ml,Beverages,10,35
+2026-09-20,Red Bull,Beverages,2,125
+2026-09-20,Dettol Soap,Personal Care,4,45
+2026-09-20,Colgate Toothpaste,Personal Care,3,95
+2026-09-20,Head & Shoulders,Personal Care,2,190
+2026-09-20,Surf Excel 1kg,Household,6,130
+2026-09-20,Harpic Cleaner,Household,2,95
+2026-09-20,Notebook,Stationery,8,50
+2026-09-20,Pen Pack,Stationery,2,60
+2026-09-20,Candles Pack,Household,2,30
+2026-09-20,Matchbox,Household,34,3
+2026-09-21,Aashirvaad Atta 10kg,Grocery,3,480
+2026-09-21,Toor Dal 1kg,Grocery,1,160
+2026-09-21,Sunflower Oil 1L,Grocery,1,145
+2026-09-21,Sugar 1kg,Grocery,6,48
+2026-09-21,Tata Salt 1kg,Grocery,8,28
+2026-09-21,Tea Powder 500g,Grocery,4,260
+2026-09-21,Maggi Noodles Pack,Snacks,4,14
+2026-09-21,Lays Chips,Snacks,11,20
+2026-09-21,Parle-G Biscuit,Snacks,4,10
+2026-09-21,Good Day Biscuit,Snacks,2,30
+2026-09-21,Kurkure,Snacks,6,20
+2026-09-21,Amul Milk 1L,Dairy,9,66
+2026-09-21,Amul Butter 100g,Dairy,2,58
+2026-09-21,Paneer 200g,Dairy,3,90
+2026-09-21,Curd 400g,Dairy,1,40
+2026-09-21,Coca-Cola 750ml,Beverages,1,40
+2026-09-21,Frooti 600ml,Beverages,6,35
+2026-09-21,Bisleri Water 1L,Beverages,1,20
+2026-09-21,Red Bull,Beverages,1,125
+2026-09-21,Colgate Toothpaste,Personal Care,2,95
+2026-09-21,Head & Shoulders,Personal Care,2,190
+2026-09-21,Vim Dishwash,Household,1,40
+2026-09-21,Harpic Cleaner,Household,3,95
+2026-09-21,Notebook,Stationery,4,50
+2026-09-21,Pen Pack,Stationery,1,60
+2026-09-21,Candles Pack,Household,2,30
+2026-09-21,Matchbox,Household,15,3
+2026-09-22,Basmati Rice 5kg,Grocery,4,620
+2026-09-22,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-22,Toor Dal 1kg,Grocery,2,160
+2026-09-22,Sunflower Oil 1L,Grocery,5,145
+2026-09-22,Sugar 1kg,Grocery,6,48
+2026-09-22,Tata Salt 1kg,Grocery,4,28
+2026-09-22,Tea Powder 500g,Grocery,3,260
+2026-09-22,Maggi Noodles Pack,Snacks,8,14
+2026-09-22,Lays Chips,Snacks,13,20
+2026-09-22,Parle-G Biscuit,Snacks,14,10
+2026-09-22,Good Day Biscuit,Snacks,4,30
+2026-09-22,Kurkure,Snacks,4,20
+2026-09-22,Amul Milk 1L,Dairy,9,66
+2026-09-22,Paneer 200g,Dairy,1,90
+2026-09-22,Bisleri Water 1L,Beverages,8,20
+2026-09-22,Red Bull,Beverages,1,125
+2026-09-22,Dettol Soap,Personal Care,4,45
+2026-09-22,Colgate Toothpaste,Personal Care,1,95
+2026-09-22,Head & Shoulders,Personal Care,1,190
+2026-09-22,Surf Excel 1kg,Household,3,130
+2026-09-22,Vim Dishwash,Household,3,40
+2026-09-22,Harpic Cleaner,Household,2,95
+2026-09-22,Notebook,Stationery,2,50
+2026-09-22,Pen Pack,Stationery,2,60
+2026-09-22,Candles Pack,Household,1,30
+2026-09-22,Matchbox,Household,34,3
+2026-09-23,Aashirvaad Atta 10kg,Grocery,5,480
+2026-09-23,Toor Dal 1kg,Grocery,2,160
+2026-09-23,Sunflower Oil 1L,Grocery,1,145
+2026-09-23,Sugar 1kg,Grocery,8,48
+2026-09-23,Tata Salt 1kg,Grocery,6,28
+2026-09-23,Tea Powder 500g,Grocery,1,260
+2026-09-23,Maggi Noodles Pack,Snacks,13,14
+2026-09-23,Lays Chips,Snacks,7,20
+2026-09-23,Good Day Biscuit,Snacks,1,30
+2026-09-23,Kurkure,Snacks,6,20
+2026-09-23,Amul Milk 1L,Dairy,3,66
+2026-09-23,Amul Butter 100g,Dairy,2,58
+2026-09-23,Paneer 200g,Dairy,2,90
+2026-09-23,Curd 400g,Dairy,2,40
+2026-09-23,Coca-Cola 750ml,Beverages,3,40
+2026-09-23,Frooti 600ml,Beverages,4,35
+2026-09-23,Bisleri Water 1L,Beverages,9,20
+2026-09-23,Red Bull,Beverages,1,125
+2026-09-23,Dettol Soap,Personal Care,1,45
+2026-09-23,Colgate Toothpaste,Personal Care,4,95
+2026-09-23,Surf Excel 1kg,Household,2,130
+2026-09-23,Vim Dishwash,Household,2,40
+2026-09-23,Harpic Cleaner,Household,2,95
+2026-09-23,Notebook,Stationery,1,50
+2026-09-23,Candles Pack,Household,1,30
+2026-09-23,Matchbox,Household,18,3
+2026-09-24,Basmati Rice 5kg,Grocery,2,620
+2026-09-24,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-24,Toor Dal 1kg,Grocery,4,160
+2026-09-24,Sunflower Oil 1L,Grocery,1,145
+2026-09-24,Sugar 1kg,Grocery,1,48
+2026-09-24,Tata Salt 1kg,Grocery,7,28
+2026-09-24,Tea Powder 500g,Grocery,1,260
+2026-09-24,Maggi Noodles Pack,Snacks,12,14
+2026-09-24,Lays Chips,Snacks,5,20
+2026-09-24,Parle-G Biscuit,Snacks,21,10
+2026-09-24,Good Day Biscuit,Snacks,6,30
+2026-09-24,Kurkure,Snacks,7,20
+2026-09-24,Amul Milk 1L,Dairy,8,66
+2026-09-24,Amul Butter 100g,Dairy,4,58
+2026-09-24,Curd 400g,Dairy,7,40
+2026-09-24,Coca-Cola 750ml,Beverages,8,40
+2026-09-24,Frooti 600ml,Beverages,8,35
+2026-09-24,Bisleri Water 1L,Beverages,7,20
+2026-09-24,Red Bull,Beverages,1,125
+2026-09-24,Dettol Soap,Personal Care,6,45
+2026-09-24,Colgate Toothpaste,Personal Care,2,95
+2026-09-24,Head & Shoulders,Personal Care,1,190
+2026-09-24,Surf Excel 1kg,Household,1,130
+2026-09-24,Vim Dishwash,Household,1,40
+2026-09-24,Harpic Cleaner,Household,2,95
+2026-09-24,Notebook,Stationery,4,50
+2026-09-24,Pen Pack,Stationery,2,60
+2026-09-24,Candles Pack,Household,1,30
+2026-09-24,Matchbox,Household,11,3
+2026-09-25,Basmati Rice 5kg,Grocery,4,620
+2026-09-25,Toor Dal 1kg,Grocery,1,160
+2026-09-25,Sunflower Oil 1L,Grocery,1,145
+2026-09-25,Sugar 1kg,Grocery,2,48
+2026-09-25,Tata Salt 1kg,Grocery,6,28
+2026-09-25,Tea Powder 500g,Grocery,1,260
+2026-09-25,Maggi Noodles Pack,Snacks,14,14
+2026-09-25,Lays Chips,Snacks,7,20
+2026-09-25,Parle-G Biscuit,Snacks,18,10
+2026-09-25,Good Day Biscuit,Snacks,1,30
+2026-09-25,Amul Milk 1L,Dairy,9,66
+2026-09-25,Amul Butter 100g,Dairy,2,58
+2026-09-25,Paneer 200g,Dairy,1,90
+2026-09-25,Coca-Cola 750ml,Beverages,2,40
+2026-09-25,Frooti 600ml,Beverages,3,35
+2026-09-25,Red Bull,Beverages,2,125
+2026-09-25,Dettol Soap,Personal Care,5,45
+2026-09-25,Colgate Toothpaste,Personal Care,1,95
+2026-09-25,Head & Shoulders,Personal Care,1,190
+2026-09-25,Surf Excel 1kg,Household,1,130
+2026-09-25,Vim Dishwash,Household,5,40
+2026-09-25,Harpic Cleaner,Household,1,95
+2026-09-25,Notebook,Stationery,4,50
+2026-09-25,Candles Pack,Household,1,30
+2026-09-25,Matchbox,Household,18,3
+2026-09-26,Basmati Rice 5kg,Grocery,2,620
+2026-09-26,Aashirvaad Atta 10kg,Grocery,6,480
+2026-09-26,Toor Dal 1kg,Grocery,3,160
+2026-09-26,Sunflower Oil 1L,Grocery,7,145
+2026-09-26,Tata Salt 1kg,Grocery,8,28
+2026-09-26,Tea Powder 500g,Grocery,7,260
+2026-09-26,Maggi Noodles Pack,Snacks,20,14
+2026-09-26,Lays Chips,Snacks,16,20
+2026-09-26,Parle-G Biscuit,Snacks,6,10
+2026-09-26,Good Day Biscuit,Snacks,7,30
+2026-09-26,Amul Milk 1L,Dairy,3,66
+2026-09-26,Amul Butter 100g,Dairy,2,58
+2026-09-26,Paneer 200g,Dairy,2,90
+2026-09-26,Curd 400g,Dairy,7,40
+2026-09-26,Coca-Cola 750ml,Beverages,2,40
+2026-09-26,Frooti 600ml,Beverages,11,35
+2026-09-26,Bisleri Water 1L,Beverages,11,20
+2026-09-26,Red Bull,Beverages,3,125
+2026-09-26,Dettol Soap,Personal Care,3,45
+2026-09-26,Colgate Toothpaste,Personal Care,2,95
+2026-09-26,Head & Shoulders,Personal Care,2,190
+2026-09-26,Surf Excel 1kg,Household,3,130
+2026-09-26,Vim Dishwash,Household,2,40
+2026-09-26,Notebook,Stationery,7,50
+2026-09-26,Pen Pack,Stationery,4,60
+2026-09-26,Candles Pack,Household,2,30
+2026-09-26,Matchbox,Household,20,3
+2026-09-27,Basmati Rice 5kg,Grocery,4,620
+2026-09-27,Toor Dal 1kg,Grocery,3,160
+2026-09-27,Sunflower Oil 1L,Grocery,6,145
+2026-09-27,Sugar 1kg,Grocery,7,48
+2026-09-27,Tata Salt 1kg,Grocery,3,28
+2026-09-27,Maggi Noodles Pack,Snacks,20,14
+2026-09-27,Lays Chips,Snacks,19,20
+2026-09-27,Parle-G Biscuit,Snacks,8,10
+2026-09-27,Good Day Biscuit,Snacks,2,30
+2026-09-27,Kurkure,Snacks,10,20
+2026-09-27,Amul Milk 1L,Dairy,15,66
+2026-09-27,Amul Butter 100g,Dairy,2,58
+2026-09-27,Paneer 200g,Dairy,3,90
+2026-09-27,Curd 400g,Dairy,4,40
+2026-09-27,Coca-Cola 750ml,Beverages,8,40
+2026-09-27,Frooti 600ml,Beverages,3,35
+2026-09-27,Bisleri Water 1L,Beverages,11,20
+2026-09-27,Red Bull,Beverages,2,125
+2026-09-27,Dettol Soap,Personal Care,3,45
+2026-09-27,Colgate Toothpaste,Personal Care,2,95
+2026-09-27,Head & Shoulders,Personal Care,2,190
+2026-09-27,Surf Excel 1kg,Household,2,130
+2026-09-27,Harpic Cleaner,Household,3,95
+2026-09-27,Notebook,Stationery,2,50
+2026-09-27,Pen Pack,Stationery,2,60
+2026-09-27,Candles Pack,Household,2,30
+2026-09-28,Basmati Rice 5kg,Grocery,2,620
+2026-09-28,Aashirvaad Atta 10kg,Grocery,3,480
+2026-09-28,Toor Dal 1kg,Grocery,2,160
+2026-09-28,Sunflower Oil 1L,Grocery,1,145
+2026-09-28,Sugar 1kg,Grocery,10,48
+2026-09-28,Tata Salt 1kg,Grocery,1,28
+2026-09-28,Tea Powder 500g,Grocery,1,260
+2026-09-28,Maggi Noodles Pack,Snacks,4,14
+2026-09-28,Lays Chips,Snacks,9,20
+2026-09-28,Parle-G Biscuit,Snacks,15,10
+2026-09-28,Good Day Biscuit,Snacks,2,30
+2026-09-28,Kurkure,Snacks,1,20
+2026-09-28,Amul Milk 1L,Dairy,6,66
+2026-09-28,Amul Butter 100g,Dairy,1,58
+2026-09-28,Paneer 200g,Dairy,2,90
+2026-09-28,Curd 400g,Dairy,1,40
+2026-09-28,Coca-Cola 750ml,Beverages,1,40
+2026-09-28,Frooti 600ml,Beverages,6,35
+2026-09-28,Bisleri Water 1L,Beverages,4,20
+2026-09-28,Red Bull,Beverages,1,125
+2026-09-28,Colgate Toothpaste,Personal Care,2,95
+2026-09-28,Head & Shoulders,Personal Care,1,190
+2026-09-28,Surf Excel 1kg,Household,1,130
+2026-09-28,Vim Dishwash,Household,1,40
+2026-09-28,Harpic Cleaner,Household,1,95
+2026-09-28,Notebook,Stationery,2,50
+2026-09-28,Pen Pack,Stationery,3,60
+2026-09-28,Candles Pack,Household,1,30
+2026-09-28,Matchbox,Household,19,3
+2026-09-29,Basmati Rice 5kg,Grocery,6,620
+2026-09-29,Aashirvaad Atta 10kg,Grocery,1,480
+2026-09-29,Toor Dal 1kg,Grocery,3,160
+2026-09-29,Sunflower Oil 1L,Grocery,1,145
+2026-09-29,Sugar 1kg,Grocery,2,48
+2026-09-29,Tata Salt 1kg,Grocery,7,28
+2026-09-29,Tea Powder 500g,Grocery,2,260
+2026-09-29,Maggi Noodles Pack,Snacks,9,14
+2026-09-29,Lays Chips,Snacks,12,20
+2026-09-29,Parle-G Biscuit,Snacks,19,10
+2026-09-29,Kurkure,Snacks,9,20
+2026-09-29,Amul Milk 1L,Dairy,6,66
+2026-09-29,Curd 400g,Dairy,2,40
+2026-09-29,Coca-Cola 750ml,Beverages,5,40
+2026-09-29,Frooti 600ml,Beverages,4,35
+2026-09-29,Bisleri Water 1L,Beverages,8,20
+2026-09-29,Red Bull,Beverages,3,125
+2026-09-29,Dettol Soap,Personal Care,7,45
+2026-09-29,Head & Shoulders,Personal Care,3,190
+2026-09-29,Surf Excel 1kg,Household,2,130
+2026-09-29,Vim Dishwash,Household,3,40
+2026-09-29,Harpic Cleaner,Household,1,95
+2026-09-29,Notebook,Stationery,3,50
+2026-09-29,Pen Pack,Stationery,1,60
+2026-09-29,Candles Pack,Household,1,30
+2026-09-30,Basmati Rice 5kg,Grocery,1,620
+2026-09-30,Toor Dal 1kg,Grocery,2,160
+2026-09-30,Sunflower Oil 1L,Grocery,3,145
+2026-09-30,Sugar 1kg,Grocery,7,48
+2026-09-30,Tata Salt 1kg,Grocery,7,28
+2026-09-30,Tea Powder 500g,Grocery,3,260
+2026-09-30,Maggi Noodles Pack,Snacks,5,14
+2026-09-30,Lays Chips,Snacks,3,20
+2026-09-30,Parle-G Biscuit,Snacks,9,10
+2026-09-30,Good Day Biscuit,Snacks,5,30
+2026-09-30,Kurkure,Snacks,2,20
+2026-09-30,Amul Milk 1L,Dairy,3,66
+2026-09-30,Amul Butter 100g,Dairy,3,58
+2026-09-30,Curd 400g,Dairy,1,40
+2026-09-30,Coca-Cola 750ml,Beverages,3,40
+2026-09-30,Bisleri Water 1L,Beverages,10,20
+2026-09-30,Red Bull,Beverages,1,125
+2026-09-30,Colgate Toothpaste,Personal Care,1,95
+2026-09-30,Head & Shoulders,Personal Care,1,190
+2026-09-30,Vim Dishwash,Household,1,40
+2026-09-30,Notebook,Stationery,1,50
+2026-09-30,Pen Pack,Stationery,2,60
+2026-09-30,Candles Pack,Household,1,30
+2026-09-30,Matchbox,Household,23,3
+2026-10-01,Basmati Rice 5kg,Grocery,1,620
+2026-10-01,Aashirvaad Atta 10kg,Grocery,4,480
+2026-10-01,Toor Dal 1kg,Grocery,1,160
+2026-10-01,Sunflower Oil 1L,Grocery,6,145
+2026-10-01,Sugar 1kg,Grocery,1,48
+2026-10-01,Tea Powder 500g,Grocery,4,260
+2026-10-01,Maggi Noodles Pack,Snacks,13,14
+2026-10-01,Lays Chips,Snacks,7,20
+2026-10-01,Parle-G Biscuit,Snacks,1,10
+2026-10-01,Good Day Biscuit,Snacks,3,30
+2026-10-01,Kurkure,Snacks,2,20
+2026-10-01,Amul Milk 1L,Dairy,6,66
+2026-10-01,Amul Butter 100g,Dairy,1,58
+2026-10-01,Paneer 200g,Dairy,2,90
+2026-10-01,Curd 400g,Dairy,1,40
+2026-10-01,Coca-Cola 750ml,Beverages,9,40
+2026-10-01,Frooti 600ml,Beverages,1,35
+2026-10-01,Bisleri Water 1L,Beverages,5,20
+2026-10-01,Red Bull,Beverages,1,125
+2026-10-01,Dettol Soap,Personal Care,2,45
+2026-10-01,Colgate Toothpaste,Personal Care,1,95
+2026-10-01,Head & Shoulders,Personal Care,1,190
+2026-10-01,Surf Excel 1kg,Household,2,130
+2026-10-01,Harpic Cleaner,Household,2,95
+2026-10-01,Notebook,Stationery,3,50
+2026-10-01,Pen Pack,Stationery,1,60
+2026-10-01,Candles Pack,Household,1,30
+2026-10-01,Matchbox,Household,39,3
+2026-10-02,Aashirvaad Atta 10kg,Grocery,4,480
+2026-10-02,Toor Dal 1kg,Grocery,2,160
+2026-10-02,Sunflower Oil 1L,Grocery,8,145
+2026-10-02,Tata Salt 1kg,Grocery,9,28
+2026-10-02,Tea Powder 500g,Grocery,1,260
+2026-10-02,Maggi Noodles Pack,Snacks,10,14
+2026-10-02,Lays Chips,Snacks,9,20
+2026-10-02,Parle-G Biscuit,Snacks,1,10
+2026-10-02,Good Day Biscuit,Snacks,2,30
+2026-10-02,Amul Butter 100g,Dairy,1,58
+2026-10-02,Paneer 200g,Dairy,1,90
+2026-10-02,Coca-Cola 750ml,Beverages,1,40
+2026-10-02,Bisleri Water 1L,Beverages,5,20
+2026-10-02,Red Bull,Beverages,1,125
+2026-10-02,Head & Shoulders,Personal Care,1,190
+2026-10-02,Surf Excel 1kg,Household,2,130
+2026-10-02,Notebook,Stationery,3,50
+2026-10-02,Pen Pack,Stationery,2,60
+2026-10-02,Candles Pack,Household,1,30
+2026-10-03,Basmati Rice 5kg,Grocery,7,620
+2026-10-03,Toor Dal 1kg,Grocery,7,160
+2026-10-03,Sunflower Oil 1L,Grocery,2,145
+2026-10-03,Sugar 1kg,Grocery,3,48
+2026-10-03,Tata Salt 1kg,Grocery,7,28
+2026-10-03,Tea Powder 500g,Grocery,4,260
+2026-10-03,Maggi Noodles Pack,Snacks,14,14
+2026-10-03,Lays Chips,Snacks,12,20
+2026-10-03,Parle-G Biscuit,Snacks,15,10
+2026-10-03,Good Day Biscuit,Snacks,4,30
+2026-10-03,Amul Milk 1L,Dairy,17,66
+2026-10-03,Paneer 200g,Dairy,2,90
+2026-10-03,Curd 400g,Dairy,10,40
+2026-10-03,Coca-Cola 750ml,Beverages,11,40
+2026-10-03,Frooti 600ml,Beverages,2,35
+2026-10-03,Bisleri Water 1L,Beverages,12,20
+2026-10-03,Red Bull,Beverages,2,125
+2026-10-03,Dettol Soap,Personal Care,3,45
+2026-10-03,Colgate Toothpaste,Personal Care,2,95
+2026-10-03,Head & Shoulders,Personal Care,2,190
+2026-10-03,Vim Dishwash,Household,2,40
+2026-10-03,Harpic Cleaner,Household,2,95
+2026-10-03,Notebook,Stationery,2,50
+2026-10-03,Pen Pack,Stationery,3,60
+2026-10-03,Candles Pack,Household,2,30
+2026-10-04,Basmati Rice 5kg,Grocery,3,620
+2026-10-04,Toor Dal 1kg,Grocery,4,160
+2026-10-04,Sunflower Oil 1L,Grocery,8,145
+2026-10-04,Sugar 1kg,Grocery,7,48
+2026-10-04,Lays Chips,Snacks,15,20
+2026-10-04,Parle-G Biscuit,Snacks,19,10
+2026-10-04,Good Day Biscuit,Snacks,6,30
+2026-10-04,Kurkure,Snacks,8,20
+2026-10-04,Amul Milk 1L,Dairy,8,66
+2026-10-04,Amul Butter 100g,Dairy,3,58
+2026-10-04,Paneer 200g,Dairy,2,90
+2026-10-04,Curd 400g,Dairy,4,40
+2026-10-04,Frooti 600ml,Beverages,8,35
+2026-10-04,Bisleri Water 1L,Beverages,14,20
+2026-10-04,Red Bull,Beverages,2,125
+2026-10-04,Dettol Soap,Personal Care,4,45
+2026-10-04,Colgate Toothpaste,Personal Care,4,95
+2026-10-04,Head & Shoulders,Personal Care,2,190
+2026-10-04,Surf Excel 1kg,Household,3,130
+2026-10-04,Vim Dishwash,Household,2,40
+2026-10-04,Harpic Cleaner,Household,2,95
+2026-10-04,Notebook,Stationery,6,50
+2026-10-04,Pen Pack,Stationery,3,60
+2026-10-04,Candles Pack,Household,3,30
+2026-10-04,Matchbox,Household,28,3
+2026-10-05,Basmati Rice 5kg,Grocery,5,620
+2026-10-05,Aashirvaad Atta 10kg,Grocery,1,480
+2026-10-05,Sunflower Oil 1L,Grocery,5,145
+2026-10-05,Sugar 1kg,Grocery,3,48
+2026-10-05,Tata Salt 1kg,Grocery,4,28
+2026-10-05,Tea Powder 500g,Grocery,2,260
+2026-10-05,Maggi Noodles Pack,Snacks,16,14
+2026-10-05,Lays Chips,Snacks,7,20
+2026-10-05,Parle-G Biscuit,Snacks,19,10
+2026-10-05,Good Day Biscuit,Snacks,8,30
+2026-10-05,Amul Milk 1L,Dairy,5,66
+2026-10-05,Amul Butter 100g,Dairy,1,58
+2026-10-05,Paneer 200g,Dairy,4,90
+2026-10-05,Curd 400g,Dairy,1,40
+2026-10-05,Coca-Cola 750ml,Beverages,1,40
+2026-10-05,Frooti 600ml,Beverages,3,35
+2026-10-05,Red Bull,Beverages,1,125
+2026-10-05,Dettol Soap,Personal Care,4,45
+2026-10-05,Colgate Toothpaste,Personal Care,3,95
+2026-10-05,Head & Shoulders,Personal Care,1,190
+2026-10-05,Surf Excel 1kg,Household,4,130
+2026-10-05,Vim Dishwash,Household,3,40
+2026-10-05,Harpic Cleaner,Household,1,95
+2026-10-05,Pen Pack,Stationery,1,60
+2026-10-05,Candles Pack,Household,1,30
+2026-10-05,Matchbox,Household,22,3
+2026-10-06,Basmati Rice 5kg,Grocery,5,620
+2026-10-06,Aashirvaad Atta 10kg,Grocery,4,480
+2026-10-06,Toor Dal 1kg,Grocery,3,160
+2026-10-06,Sunflower Oil 1L,Grocery,2,145
+2026-10-06,Sugar 1kg,Grocery,7,48
+2026-10-06,Tea Powder 500g,Grocery,5,260
+2026-10-06,Maggi Noodles Pack,Snacks,13,14
+2026-10-06,Lays Chips,Snacks,3,20
+2026-10-06,Good Day Biscuit,Snacks,3,30
+2026-10-06,Kurkure,Snacks,7,20
+2026-10-06,Amul Milk 1L,Dairy,13,66
+2026-10-06,Paneer 200g,Dairy,1,90
+2026-10-06,Curd 400g,Dairy,5,40
+2026-10-06,Bisleri Water 1L,Beverages,10,20
+2026-10-06,Red Bull,Beverages,1,125
+2026-10-06,Dettol Soap,Personal Care,1,45
+2026-10-06,Colgate Toothpaste,Personal Care,1,95
+2026-10-06,Head & Shoulders,Personal Care,1,190
+2026-10-06,Surf Excel 1kg,Household,5,130
+2026-10-06,Harpic Cleaner,Household,1,95
+2026-10-06,Notebook,Stationery,4,50
+2026-10-06,Pen Pack,Stationery,1,60
+2026-10-06,Candles Pack,Household,1,30
+2026-10-06,Matchbox,Household,28,3
+2026-10-07,Basmati Rice 5kg,Grocery,6,620
+2026-10-07,Aashirvaad Atta 10kg,Grocery,1,480
+2026-10-07,Toor Dal 1kg,Grocery,1,160
+2026-10-07,Sunflower Oil 1L,Grocery,6,145
+2026-10-07,Sugar 1kg,Grocery,4,48
+2026-10-07,Tata Salt 1kg,Grocery,4,28
+2026-10-07,Maggi Noodles Pack,Snacks,9,14
+2026-10-07,Lays Chips,Snacks,11,20
+2026-10-07,Parle-G Biscuit,Snacks,14,10
+2026-10-07,Good Day Biscuit,Snacks,6,30
+2026-10-07,Kurkure,Snacks,5,20
+2026-10-07,Amul Milk 1L,Dairy,9,66
+2026-10-07,Amul Butter 100g,Dairy,3,58
+2026-10-07,Paneer 200g,Dairy,1,90
+2026-10-07,Curd 400g,Dairy,3,40
+2026-10-07,Coca-Cola 750ml,Beverages,8,40
+2026-10-07,Frooti 600ml,Beverages,1,35
+2026-10-07,Bisleri Water 1L,Beverages,5,20
+2026-10-07,Red Bull,Beverages,1,125
+2026-10-07,Dettol Soap,Personal Care,6,45
+2026-10-07,Colgate Toothpaste,Personal Care,4,95
+2026-10-07,Surf Excel 1kg,Household,2,130
+2026-10-07,Vim Dishwash,Household,1,40
+2026-10-07,Notebook,Stationery,2,50
+2026-10-07,Pen Pack,Stationery,1,60
+2026-10-07,Matchbox,Household,19,3
+2026-10-08,Basmati Rice 5kg,Grocery,1,620
+2026-10-08,Aashirvaad Atta 10kg,Grocery,4,480
+2026-10-08,Toor Dal 1kg,Grocery,3,160
+2026-10-08,Sunflower Oil 1L,Grocery,9,145
+2026-10-08,Sugar 1kg,Grocery,3,48
+2026-10-08,Tata Salt 1kg,Grocery,8,28
+2026-10-08,Tea Powder 500g,Grocery,4,260
+2026-10-08,Maggi Noodles Pack,Snacks,2,14
+2026-10-08,Lays Chips,Snacks,7,20
+2026-10-08,Parle-G Biscuit,Snacks,2,10
+2026-10-08,Good Day Biscuit,Snacks,3,30
+2026-10-08,Kurkure,Snacks,1,20
+2026-10-08,Amul Butter 100g,Dairy,2,58
+2026-10-08,Paneer 200g,Dairy,1,90
+2026-10-08,Coca-Cola 750ml,Beverages,1,40
+2026-10-08,Bisleri Water 1L,Beverages,12,20
+2026-10-08,Red Bull,Beverages,1,125
+2026-10-08,Dettol Soap,Personal Care,4,45
+2026-10-08,Colgate Toothpaste,Personal Care,1,95
+2026-10-08,Head & Shoulders,Personal Care,2,190
+2026-10-08,Surf Excel 1kg,Household,3,130
+2026-10-08,Vim Dishwash,Household,1,40
+2026-10-08,Harpic Cleaner,Household,1,95
+2026-10-08,Notebook,Stationery,3,50
+2026-10-08,Pen Pack,Stationery,1,60
+2026-10-08,Matchbox,Household,15,3
+2026-10-09,Basmati Rice 5kg,Grocery,6,620
+2026-10-09,Aashirvaad Atta 10kg,Grocery,1,480
+2026-10-09,Toor Dal 1kg,Grocery,2,160
+2026-10-09,Sunflower Oil 1L,Grocery,3,145
+2026-10-09,Sugar 1kg,Grocery,1,48
+2026-10-09,Tata Salt 1kg,Grocery,5,28
+2026-10-09,Tea Powder 500g,Grocery,4,260
+2026-10-09,Maggi Noodles Pack,Snacks,9,14
+2026-10-09,Lays Chips,Snacks,4,20
+2026-10-09,Parle-G Biscuit,Snacks,16,10
+2026-10-09,Good Day Biscuit,Snacks,9,30
+2026-10-09,Kurkure,Snacks,4,20
+2026-10-09,Amul Milk 1L,Dairy,4,66
+2026-10-09,Amul Butter 100g,Dairy,3,58
+2026-10-09,Paneer 200g,Dairy,4,90
+2026-10-09,Curd 400g,Dairy,1,40
+2026-10-09,Coca-Cola 750ml,Beverages,1,40
+2026-10-09,Frooti 600ml,Beverages,1,35
+2026-10-09,Bisleri Water 1L,Beverages,9,20
+2026-10-09,Red Bull,Beverages,1,125
+2026-10-09,Colgate Toothpaste,Personal Care,1,95
+2026-10-09,Surf Excel 1kg,Household,2,130
+2026-10-09,Vim Dishwash,Household,7,40
+2026-10-09,Harpic Cleaner,Household,1,95
+2026-10-09,Notebook,Stationery,1,50
+2026-10-09,Pen Pack,Stationery,3,60
+2026-10-09,Candles Pack,Household,1,30
+2026-10-09,Matchbox,Household,26,3
+2026-10-10,Basmati Rice 5kg,Grocery,8,620
+2026-10-10,Aashirvaad Atta 10kg,Grocery,3,480
+2026-10-10,Toor Dal 1kg,Grocery,3,160
+2026-10-10,Sunflower Oil 1L,Grocery,2,145
+2026-10-10,Sugar 1kg,Grocery,4,48
+2026-10-10,Tata Salt 1kg,Grocery,15,28
+2026-10-10,Tea Powder 500g,Grocery,3,260
+2026-10-10,Maggi Noodles Pack,Snacks,20,14
+2026-10-10,Lays Chips,Snacks,6,20
+2026-10-10,Good Day Biscuit,Snacks,3,30
+2026-10-10,Kurkure,Snacks,10,20
+2026-10-10,Amul Milk 1L,Dairy,11,66
+2026-10-10,Amul Butter 100g,Dairy,4,58
+2026-10-10,Paneer 200g,Dairy,3,90
+2026-10-10,Curd 400g,Dairy,2,40
+2026-10-10,Coca-Cola 750ml,Beverages,2,40
+2026-10-10,Frooti 600ml,Beverages,6,35
+2026-10-10,Bisleri Water 1L,Beverages,6,20
+2026-10-10,Red Bull,Beverages,2,125
+2026-10-10,Dettol Soap,Personal Care,6,45
+2026-10-10,Head & Shoulders,Personal Care,2,190
+2026-10-10,Surf Excel 1kg,Household,6,130
+2026-10-10,Vim Dishwash,Household,7,40
+2026-10-10,Notebook,Stationery,2,50
+2026-10-10,Pen Pack,Stationery,2,60
+2026-10-11,Basmati Rice 5kg,Grocery,6,620
+2026-10-11,Toor Dal 1kg,Grocery,2,160
+2026-10-11,Sugar 1kg,Grocery,11,48
+2026-10-11,Tea Powder 500g,Grocery,2,260
+2026-10-11,Maggi Noodles Pack,Snacks,20,14
+2026-10-11,Lays Chips,Snacks,14,20
+2026-10-11,Parle-G Biscuit,Snacks,10,10
+2026-10-11,Good Day Biscuit,Snacks,8,30
+2026-10-11,Kurkure,Snacks,11,20
+2026-10-11,Amul Butter 100g,Dairy,2,58
+2026-10-11,Paneer 200g,Dairy,2,90
+2026-10-11,Curd 400g,Dairy,3,40
+2026-10-11,Coca-Cola 750ml,Beverages,7,40
+2026-10-11,Frooti 600ml,Beverages,3,35
+2026-10-11,Bisleri Water 1L,Beverages,14,20
+2026-10-11,Red Bull,Beverages,2,125
+2026-10-11,Dettol Soap,Personal Care,4,45
+2026-10-11,Colgate Toothpaste,Personal Care,6,95
+2026-10-11,Head & Shoulders,Personal Care,3,190
+2026-10-11,Surf Excel 1kg,Household,3,130
+2026-10-11,Vim Dishwash,Household,2,40
+2026-10-11,Harpic Cleaner,Household,2,95
+2026-10-11,Notebook,Stationery,2,50
+2026-10-11,Pen Pack,Stationery,2,60
+2026-10-11,Candles Pack,Household,3,30
+2026-10-12,Basmati Rice 5kg,Grocery,3,620
+2026-10-12,Aashirvaad Atta 10kg,Grocery,5,480
+2026-10-12,Toor Dal 1kg,Grocery,2,160
+2026-10-12,Sunflower Oil 1L,Grocery,9,145
+2026-10-12,Sugar 1kg,Grocery,5,48
+2026-10-12,Tata Salt 1kg,Grocery,10,28
+2026-10-12,Maggi Noodles Pack,Snacks,3,14
+2026-10-12,Lays Chips,Snacks,7,20
+2026-10-12,Parle-G Biscuit,Snacks,5,10
+2026-10-12,Good Day Biscuit,Snacks,7,30
+2026-10-12,Kurkure,Snacks,4,20
+2026-10-12,Amul Milk 1L,Dairy,7,66
+2026-10-12,Paneer 200g,Dairy,1,90
+2026-10-12,Curd 400g,Dairy,2,40
+2026-10-12,Coca-Cola 750ml,Beverages,2,40
+2026-10-12,Frooti 600ml,Beverages,4,35
+2026-10-12,Bisleri Water 1L,Beverages,8,20
+2026-10-12,Red Bull,Beverages,1,125
+2026-10-12,Dettol Soap,Personal Care,1,45
+2026-10-12,Colgate Toothpaste,Personal Care,4,95
+2026-10-12,Vim Dishwash,Household,2,40
+2026-10-12,Harpic Cleaner,Household,1,95
+2026-10-12,Notebook,Stationery,1,50
+2026-10-12,Pen Pack,Stationery,2,60
+2026-10-12,Candles Pack,Household,1,30
+2026-10-12,Matchbox,Household,31,3
+2026-10-13,Basmati Rice 5kg,Grocery,3,620
+2026-10-13,Toor Dal 1kg,Grocery,3,160
+2026-10-13,Sunflower Oil 1L,Grocery,4,145
+2026-10-13,Sugar 1kg,Grocery,5,48
+2026-10-13,Tata Salt 1kg,Grocery,4,28
+2026-10-13,Tea Powder 500g,Grocery,3,260
+2026-10-13,Maggi Noodles Pack,Snacks,7,14
+2026-10-13,Lays Chips,Snacks,5,20
+2026-10-13,Parle-G Biscuit,Snacks,11,10
+2026-10-13,Good Day Biscuit,Snacks,2,30
+2026-10-13,Kurkure,Snacks,5,20
+2026-10-13,Amul Milk 1L,Dairy,6,66
+2026-10-13,Amul Butter 100g,Dairy,2,58
+2026-10-13,Curd 400g,Dairy,3,40
+2026-10-13,Coca-Cola 750ml,Beverages,4,40
+2026-10-13,Frooti 600ml,Beverages,5,35
+2026-10-13,Bisleri Water 1L,Beverages,14,20
+2026-10-13,Red Bull,Beverages,1,125
+2026-10-13,Dettol Soap,Personal Care,1,45
+2026-10-13,Colgate Toothpaste,Personal Care,4,95
+2026-10-13,Head & Shoulders,Personal Care,3,190
+2026-10-13,Surf Excel 1kg,Household,4,130
+2026-10-13,Harpic Cleaner,Household,1,95
+2026-10-13,Notebook,Stationery,1,50
+2026-10-13,Pen Pack,Stationery,3,60
+2026-10-13,Candles Pack,Household,1,30
+2026-10-13,Matchbox,Household,20,3
+2026-10-14,Basmati Rice 5kg,Grocery,2,620
+2026-10-14,Aashirvaad Atta 10kg,Grocery,1,480
+2026-10-14,Toor Dal 1kg,Grocery,1,160
+2026-10-14,Sunflower Oil 1L,Grocery,7,145
+2026-10-14,Sugar 1kg,Grocery,4,48
+2026-10-14,Tata Salt 1kg,Grocery,8,28
+2026-10-14,Tea Powder 500g,Grocery,2,260
+2026-10-14,Maggi Noodles Pack,Snacks,8,14
+2026-10-14,Lays Chips,Snacks,9,20
+2026-10-14,Parle-G Biscuit,Snacks,12,10
+2026-10-14,Good Day Biscuit,Snacks,7,30
+2026-10-14,Kurkure,Snacks,8,20
+2026-10-14,Amul Milk 1L,Dairy,5,66
+2026-10-14,Paneer 200g,Dairy,1,90
+2026-10-14,Curd 400g,Dairy,2,40
+2026-10-14,Coca-Cola 750ml,Beverages,4,40
+2026-10-14,Frooti 600ml,Beverages,2,35
+2026-10-14,Bisleri Water 1L,Beverages,1,20
+2026-10-14,Red Bull,Beverages,1,125
+2026-10-14,Dettol Soap,Personal Care,2,45
+2026-10-14,Colgate Toothpaste,Personal Care,4,95
+2026-10-14,Head & Shoulders,Personal Care,1,190
+2026-10-14,Surf Excel 1kg,Household,3,130
+2026-10-14,Vim Dishwash,Household,4,40
+2026-10-14,Harpic Cleaner,Household,2,95
+2026-10-14,Notebook,Stationery,2,50
+2026-10-14,Pen Pack,Stationery,2,60
+2026-10-14,Matchbox,Household,27,3
+2026-10-15,Aashirvaad Atta 10kg,Grocery,4,480
+2026-10-15,Toor Dal 1kg,Grocery,1,160
+2026-10-15,Sunflower Oil 1L,Grocery,3,145
+2026-10-15,Sugar 1kg,Grocery,11,48
+2026-10-15,Tata Salt 1kg,Grocery,6,28
+2026-10-15,Tea Powder 500g,Grocery,4,260
+2026-10-15,Maggi Noodles Pack,Snacks,7,14
+2026-10-15,Lays Chips,Snacks,8,20
+2026-10-15,Parle-G Biscuit,Snacks,13,10
+2026-10-15,Good Day Biscuit,Snacks,4,30
+2026-10-15,Kurkure,Snacks,7,20
+2026-10-15,Amul Milk 1L,Dairy,8,66
+2026-10-15,Amul Butter 100g,Dairy,1,58
+2026-10-15,Paneer 200g,Dairy,1,90
+2026-10-15,Curd 400g,Dairy,1,40
+2026-10-15,Coca-Cola 750ml,Beverages,3,40
+2026-10-15,Frooti 600ml,Beverages,6,35
+2026-10-15,Bisleri Water 1L,Beverages,9,20
+2026-10-15,Red Bull,Beverages,1,125
+2026-10-15,Dettol Soap,Personal Care,1,45
+2026-10-15,Colgate Toothpaste,Personal Care,1,95
+2026-10-15,Vim Dishwash,Household,1,40
+2026-10-15,Harpic Cleaner,Household,1,95
+2026-10-15,Notebook,Stationery,4,50
+2026-10-15,Pen Pack,Stationery,2,60
+2026-10-15,Candles Pack,Household,1,30
+2026-10-15,Matchbox,Household,16,3
+2026-10-16,Basmati Rice 5kg,Grocery,4,620
+2026-10-16,Aashirvaad Atta 10kg,Grocery,6,480
+2026-10-16,Toor Dal 1kg,Grocery,4,160
+2026-10-16,Sunflower Oil 1L,Grocery,1,145
+2026-10-16,Sugar 1kg,Grocery,3,48
+2026-10-16,Tata Salt 1kg,Grocery,2,28
+2026-10-16,Tea Powder 500g,Grocery,1,260
+2026-10-16,Maggi Noodles Pack,Snacks,12,14
+2026-10-16,Parle-G Biscuit,Snacks,10,10
+2026-10-16,Good Day Biscuit,Snacks,8,30
+2026-10-16,Kurkure,Snacks,6,20
+2026-10-16,Amul Milk 1L,Dairy,8,66
+2026-10-16,Amul Butter 100g,Dairy,6,58
+2026-10-16,Frooti 600ml,Beverages,3,35
+2026-10-16,Bisleri Water 1L,Beverages,14,20
+2026-10-16,Red Bull,Beverages,1,125
+2026-10-16,Dettol Soap,Personal Care,1,45
+2026-10-16,Colgate Toothpaste,Personal Care,1,95
+2026-10-16,Head & Shoulders,Personal Care,1,190
+2026-10-16,Vim Dishwash,Household,4,40
+2026-10-16,Harpic Cleaner,Household,1,95
+2026-10-16,Notebook,Stationery,1,50
+2026-10-16,Pen Pack,Stationery,1,60
+2026-10-16,Candles Pack,Household,1,30
+2026-10-16,Matchbox,Household,9,3
+2026-10-17,Basmati Rice 5kg,Grocery,3,620
+2026-10-17,Aashirvaad Atta 10kg,Grocery,7,480
+2026-10-17,Toor Dal 1kg,Grocery,2,160
+2026-10-17,Sugar 1kg,Grocery,11,48
+2026-10-17,Tata Salt 1kg,Grocery,11,28
+2026-10-17,Tea Powder 500g,Grocery,2,260
+2026-10-17,Maggi Noodles Pack,Snacks,11,14
+2026-10-17,Lays Chips,Snacks,3,20
+2026-10-17,Parle-G Biscuit,Snacks,15,10
+2026-10-17,Good Day Biscuit,Snacks,10,30
+2026-10-17,Amul Milk 1L,Dairy,11,66
+2026-10-17,Amul Butter 100g,Dairy,3,58
+2026-10-17,Curd 400g,Dairy,2,40
+2026-10-17,Coca-Cola 750ml,Beverages,7,40
+2026-10-17,Frooti 600ml,Beverages,2,35
+2026-10-17,Red Bull,Beverages,2,125
+2026-10-17,Dettol Soap,Personal Care,3,45
+2026-10-17,Colgate Toothpaste,Personal Care,3,95
+2026-10-17,Head & Shoulders,Personal Care,3,190
+2026-10-17,Surf Excel 1kg,Household,3,130
+2026-10-17,Vim Dishwash,Household,6,40
+2026-10-17,Harpic Cleaner,Household,3,95
+2026-10-17,Pen Pack,Stationery,2,60
+2026-10-18,Basmati Rice 5kg,Grocery,4,620
+2026-10-18,Aashirvaad Atta 10kg,Grocery,2,480
+2026-10-18,Toor Dal 1kg,Grocery,3,160
+2026-10-18,Sunflower Oil 1L,Grocery,3,145
+2026-10-18,Sugar 1kg,Grocery,12,48
+2026-10-18,Tata Salt 1kg,Grocery,6,28
+2026-10-18,Tea Powder 500g,Grocery,4,260
+2026-10-18,Maggi Noodles Pack,Snacks,17,14
+2026-10-18,Lays Chips,Snacks,16,20
+2026-10-18,Parle-G Biscuit,Snacks,11,10
+2026-10-18,Good Day Biscuit,Snacks,2,30
+2026-10-18,Kurkure,Snacks,10,20
+2026-10-18,Amul Milk 1L,Dairy,11,66
+2026-10-18,Amul Butter 100g,Dairy,3,58
+2026-10-18,Paneer 200g,Dairy,2,90
+2026-10-18,Curd 400g,Dairy,3,40
+2026-10-18,Coca-Cola 750ml,Beverages,11,40
+2026-10-18,Frooti 600ml,Beverages,11,35
+2026-10-18,Bisleri Water 1L,Beverages,16,20
+2026-10-18,Red Bull,Beverages,2,125
+2026-10-18,Dettol Soap,Personal Care,6,45
+2026-10-18,Head & Shoulders,Personal Care,3,190
+2026-10-18,Surf Excel 1kg,Household,4,130
+2026-10-18,Vim Dishwash,Household,8,40
+2026-10-18,Harpic Cleaner,Household,2,95
+2026-10-18,Notebook,Stationery,3,50
+2026-10-18,Pen Pack,Stationery,4,60
+2026-10-18,Candles Pack,Household,2,30
+2026-10-18,Matchbox,Household,27,3
+2026-10-19,Basmati Rice 5kg,Grocery,8,620
+2026-10-19,Aashirvaad Atta 10kg,Grocery,3,480
+2026-10-19,Toor Dal 1kg,Grocery,4,160
+2026-10-19,Sunflower Oil 1L,Grocery,1,145
+2026-10-19,Sugar 1kg,Grocery,6,48
+2026-10-19,Tata Salt 1kg,Grocery,5,28
+2026-10-19,Tea Powder 500g,Grocery,2,260
+2026-10-19,Lays Chips,Snacks,11,20
+2026-10-19,Parle-G Biscuit,Snacks,19,10
+2026-10-19,Good Day Biscuit,Snacks,2,30
+2026-10-19,Kurkure,Snacks,5,20
+2026-10-19,Amul Milk 1L,Dairy,17,66
+2026-10-19,Amul Butter 100g,Dairy,1,58
+2026-10-19,Paneer 200g,Dairy,2,90
+2026-10-19,Curd 400g,Dairy,1,40
+2026-10-19,Coca-Cola 750ml,Beverages,2,40
+2026-10-19,Frooti 600ml,Beverages,2,35
+2026-10-19,Bisleri Water 1L,Beverages,15,20
+2026-10-19,Red Bull,Beverages,1,125
+2026-10-19,Dettol Soap,Personal Care,3,45
+2026-10-19,Colgate Toothpaste,Personal Care,1,95
+2026-10-19,Head & Shoulders,Personal Care,1,190
+2026-10-19,Surf Excel 1kg,Household,4,130
+2026-10-19,Vim Dishwash,Household,1,40
+2026-10-19,Notebook,Stationery,3,50
+2026-10-19,Pen Pack,Stationery,1,60
+2026-10-19,Candles Pack,Household,1,30
+2026-10-19,Matchbox,Household,32,3
+2026-10-20,Basmati Rice 5kg,Grocery,3,620
+2026-10-20,Aashirvaad Atta 10kg,Grocery,1,480
+2026-10-20,Toor Dal 1kg,Grocery,1,160
+2026-10-20,Sunflower Oil 1L,Grocery,3,145
+2026-10-20,Sugar 1kg,Grocery,7,48
+2026-10-20,Tata Salt 1kg,Grocery,8,28
+2026-10-20,Maggi Noodles Pack,Snacks,8,14
+2026-10-20,Lays Chips,Snacks,9,20
+2026-10-20,Good Day Biscuit,Snacks,8,30
+2026-10-20,Kurkure,Snacks,1,20
+2026-10-20,Amul Milk 1L,Dairy,9,66
+2026-10-20,Amul Butter 100g,Dairy,3,58
+2026-10-20,Paneer 200g,Dairy,1,90
+2026-10-20,Curd 400g,Dairy,3,40
+2026-10-20,Coca-Cola 750ml,Beverages,6,40
+2026-10-20,Frooti 600ml,Beverages,2,35
+2026-10-20,Bisleri Water 1L,Beverages,10,20
+2026-10-20,Dettol Soap,Personal Care,4,45
+2026-10-20,Head & Shoulders,Personal Care,3,190
+2026-10-20,Surf Excel 1kg,Household,3,130
+2026-10-20,Vim Dishwash,Household,1,40
+2026-10-20,Harpic Cleaner,Household,1,95
+2026-10-20,Pen Pack,Stationery,3,60
+2026-10-20,Matchbox,Household,10,3
+2026-10-21,Basmati Rice 5kg,Grocery,6,620
+2026-10-21,Aashirvaad Atta 10kg,Grocery,2,480
+2026-10-21,Toor Dal 1kg,Grocery,1,160
+2026-10-21,Sunflower Oil 1L,Grocery,7,145
+2026-10-21,Sugar 1kg,Grocery,6,48
+2026-10-21,Tata Salt 1kg,Grocery,3,28
+2026-10-21,Tea Powder 500g,Grocery,1,260
+2026-10-21,Maggi Noodles Pack,Snacks,15,14
+2026-10-21,Parle-G Biscuit,Snacks,9,10
+2026-10-21,Good Day Biscuit,Snacks,4,30
+2026-10-21,Kurkure,Snacks,2,20
+2026-10-21,Amul Milk 1L,Dairy,10,66
+2026-10-21,Amul Butter 100g,Dairy,5,58
+2026-10-21,Paneer 200g,Dairy,1,90
+2026-10-21,Curd 400g,Dairy,4,40
+2026-10-21,Coca-Cola 750ml,Beverages,2,40
+2026-10-21,Frooti 600ml,Beverages,1,35
+2026-10-21,Bisleri Water 1L,Beverages,7,20
+2026-10-21,Red Bull,Beverages,2,125
+2026-10-21,Dettol Soap,Personal Care,1,45
+2026-10-21,Head & Shoulders,Personal Care,3,190
+2026-10-21,Surf Excel 1kg,Household,1,130
+2026-10-21,Vim Dishwash,Household,2,40
+2026-10-21,Harpic Cleaner,Household,1,95
+2026-10-21,Notebook,Stationery,2,50
+2026-10-21,Pen Pack,Stationery,2,60
+2026-10-21,Candles Pack,Household,1,30
+2026-10-21,Matchbox,Household,20,3
+2026-10-22,Basmati Rice 5kg,Grocery,3,620
+2026-10-22,Aashirvaad Atta 10kg,Grocery,1,480
+2026-10-22,Sunflower Oil 1L,Grocery,3,145
+2026-10-22,Sugar 1kg,Grocery,7,48
+2026-10-22,Tea Powder 500g,Grocery,4,260
+2026-10-22,Maggi Noodles Pack,Snacks,10,14
+2026-10-22,Parle-G Biscuit,Snacks,8,10
+2026-10-22,Good Day Biscuit,Snacks,1,30
+2026-10-22,Kurkure,Snacks,10,20
+2026-10-22,Amul Milk 1L,Dairy,8,66
+2026-10-22,Amul Butter 100g,Dairy,1,58
+2026-10-22,Paneer 200g,Dairy,1,90
+2026-10-22,Coca-Cola 750ml,Beverages,2,40
+2026-10-22,Frooti 600ml,Beverages,1,35
+2026-10-22,Red Bull,Beverages,2,125
+2026-10-22,Dettol Soap,Personal Care,3,45
+2026-10-22,Colgate Toothpaste,Personal Care,4,95
+2026-10-22,Head & Shoulders,Personal Care,1,190
+2026-10-22,Surf Excel 1kg,Household,5,130
+2026-10-22,Vim Dishwash,Household,4,40
+2026-10-22,Harpic Cleaner,Household,1,95
+2026-10-22,Notebook,Stationery,4,50
+2026-10-22,Pen Pack,Stationery,1,60
+2026-10-22,Candles Pack,Household,1,30
+2026-10-22,Matchbox,Household,11,3
+2026-10-23,Basmati Rice 5kg,Grocery,4,620
+2026-10-23,Aashirvaad Atta 10kg,Grocery,2,480
+2026-10-23,Toor Dal 1kg,Grocery,1,160
+2026-10-23,Sugar 1kg,Grocery,6,48
+2026-10-23,Tea Powder 500g,Grocery,2,260
+2026-10-23,Maggi Noodles Pack,Snacks,1,14
+2026-10-23,Good Day Biscuit,Snacks,6,30
+2026-10-23,Amul Milk 1L,Dairy,6,66
+2026-10-23,Paneer 200g,Dairy,1,90
+2026-10-23,Curd 400g,Dairy,1,40
+2026-10-23,Coca-Cola 750ml,Beverages,6,40
+2026-10-23,Bisleri Water 1L,Beverages,10,20
+2026-10-23,Colgate Toothpaste,Personal Care,2,95
+2026-10-23,Head & Shoulders,Personal Care,3,190
+2026-10-23,Surf Excel 1kg,Household,1,130
+2026-10-23,Vim Dishwash,Household,2,40
+2026-10-23,Harpic Cleaner,Household,5,95
+2026-10-23,Notebook,Stationery,2,50
+2026-10-23,Candles Pack,Household,1,30
+2026-10-23,Matchbox,Household,16,3
+2026-10-24,Basmati Rice 5kg,Grocery,3,620
+2026-10-24,Aashirvaad Atta 10kg,Grocery,2,480
+2026-10-24,Toor Dal 1kg,Grocery,4,160
+2026-10-24,Sunflower Oil 1L,Grocery,7,145
+2026-10-24,Tata Salt 1kg,Grocery,10,28
+2026-10-24,Maggi Noodles Pack,Snacks,29,14
+2026-10-24,Lays Chips,Snacks,11,20
+2026-10-24,Parle-G Biscuit,Snacks,21,10
+2026-10-24,Good Day Biscuit,Snacks,2,30
+2026-10-24,Kurkure,Snacks,7,20
+2026-10-24,Amul Milk 1L,Dairy,16,66
+2026-10-24,Amul Butter 100g,Dairy,3,58
+2026-10-24,Paneer 200g,Dairy,2,90
+2026-10-24,Frooti 600ml,Beverages,3,35
+2026-10-24,Bisleri Water 1L,Beverages,8,20
+2026-10-24,Dettol Soap,Personal Care,7,45
+2026-10-24,Colgate Toothpaste,Personal Care,2,95
+2026-10-24,Surf Excel 1kg,Household,3,130
+2026-10-24,Vim Dishwash,Household,6,40
+2026-10-24,Harpic Cleaner,Household,2,95
+2026-10-24,Notebook,Stationery,3,50
+2026-10-24,Pen Pack,Stationery,3,60
+2026-10-24,Candles Pack,Household,2,30
+2026-10-24,Matchbox,Household,2,3
+2026-10-25,Basmati Rice 5kg,Grocery,2,620
+2026-10-25,Aashirvaad Atta 10kg,Grocery,7,480
+2026-10-25,Toor Dal 1kg,Grocery,3,160
+2026-10-25,Sunflower Oil 1L,Grocery,4,145
+2026-10-25,Tata Salt 1kg,Grocery,2,28
+2026-10-25,Tea Powder 500g,Grocery,2,260
+2026-10-25,Maggi Noodles Pack,Snacks,12,14
+2026-10-25,Lays Chips,Snacks,4,20
+2026-10-25,Parle-G Biscuit,Snacks,6,10
+2026-10-25,Good Day Biscuit,Snacks,6,30
+2026-10-25,Kurkure,Snacks,3,20
+2026-10-25,Amul Milk 1L,Dairy,4,66
+2026-10-25,Amul Butter 100g,Dairy,3,58
+2026-10-25,Paneer 200g,Dairy,7,90
+2026-10-25,Curd 400g,Dairy,2,40
+2026-10-25,Coca-Cola 750ml,Beverages,6,40
+2026-10-25,Frooti 600ml,Beverages,10,35
+2026-10-25,Bisleri Water 1L,Beverages,7,20
+2026-10-25,Red Bull,Beverages,2,125
+2026-10-25,Dettol Soap,Personal Care,2,45
+2026-10-25,Colgate Toothpaste,Personal Care,2,95
+2026-10-25,Head & Shoulders,Personal Care,2,190
+2026-10-25,Harpic Cleaner,Household,2,95
+2026-10-25,Notebook,Stationery,6,50
+2026-10-25,Pen Pack,Stationery,3,60
+2026-10-25,Candles Pack,Household,2,30
+2026-10-25,Matchbox,Household,25,3
+2026-10-26,Basmati Rice 5kg,Grocery,1,620
+2026-10-26,Aashirvaad Atta 10kg,Grocery,1,480
+2026-10-26,Toor Dal 1kg,Grocery,6,160
+2026-10-26,Sunflower Oil 1L,Grocery,1,145
+2026-10-26,Sugar 1kg,Grocery,5,48
+2026-10-26,Tata Salt 1kg,Grocery,4,28
+2026-10-26,Tea Powder 500g,Grocery,1,260
+2026-10-26,Maggi Noodles Pack,Snacks,6,14
+2026-10-26,Lays Chips,Snacks,10,20
+2026-10-26,Parle-G Biscuit,Snacks,14,10
+2026-10-26,Good Day Biscuit,Snacks,8,30
+2026-10-26,Kurkure,Snacks,5,20
+2026-10-26,Amul Milk 1L,Dairy,3,66
+2026-10-26,Amul Butter 100g,Dairy,2,58
+2026-10-26,Paneer 200g,Dairy,1,90
+2026-10-26,Coca-Cola 750ml,Beverages,1,40
+2026-10-26,Frooti 600ml,Beverages,6,35
+2026-10-26,Bisleri Water 1L,Beverages,12,20
+2026-10-26,Red Bull,Beverages,1,125
+2026-10-26,Dettol Soap,Personal Care,2,45
+2026-10-26,Colgate Toothpaste,Personal Care,4,95
+2026-10-26,Head & Shoulders,Personal Care,1,190
+2026-10-26,Surf Excel 1kg,Household,3,130
+2026-10-26,Harpic Cleaner,Household,3,95
+2026-10-26,Notebook,Stationery,1,50
+2026-10-26,Pen Pack,Stationery,1,60
+2026-10-26,Candles Pack,Household,1,30
+2026-10-26,Matchbox,Household,7,3
+2026-10-27,Aashirvaad Atta 10kg,Grocery,2,480
+2026-10-27,Toor Dal 1kg,Grocery,1,160
+2026-10-27,Sunflower Oil 1L,Grocery,2,145
+2026-10-27,Sugar 1kg,Grocery,2,48
+2026-10-27,Tea Powder 500g,Grocery,3,260
+2026-10-27,Maggi Noodles Pack,Snacks,1,14
+2026-10-27,Lays Chips,Snacks,6,20
+2026-10-27,Parle-G Biscuit,Snacks,11,10
+2026-10-27,Good Day Biscuit,Snacks,5,30
+2026-10-27,Kurkure,Snacks,6,20
+2026-10-27,Amul Milk 1L,Dairy,1,66
+2026-10-27,Amul Butter 100g,Dairy,5,58
+2026-10-27,Paneer 200g,Dairy,3,90
+2026-10-27,Curd 400g,Dairy,2,40
+2026-10-27,Coca-Cola 750ml,Beverages,1,40
+2026-10-27,Frooti 600ml,Beverages,3,35
+2026-10-27,Bisleri Water 1L,Beverages,3,20
+2026-10-27,Red Bull,Beverages,1,125
+2026-10-27,Colgate Toothpaste,Personal Care,3,95
+2026-10-27,Surf Excel 1kg,Household,1,130
+2026-10-27,Vim Dishwash,Household,5,40
+2026-10-27,Notebook,Stationery,1,50
+2026-10-27,Pen Pack,Stationery,2,60
+2026-10-27,Matchbox,Household,8,3
+2026-10-28,Basmati Rice 5kg,Grocery,3,620
+2026-10-28,Aashirvaad Atta 10kg,Grocery,5,480
+2026-10-28,Sunflower Oil 1L,Grocery,1,145
+2026-10-28,Sugar 1kg,Grocery,8,48
+2026-10-28,Tata Salt 1kg,Grocery,7,28
+2026-10-28,Tea Powder 500g,Grocery,1,260
+2026-10-28,Maggi Noodles Pack,Snacks,10,14
+2026-10-28,Lays Chips,Snacks,10,20
+2026-10-28,Parle-G Biscuit,Snacks,25,10
+2026-10-28,Good Day Biscuit,Snacks,3,30
+2026-10-28,Kurkure,Snacks,9,20
+2026-10-28,Amul Milk 1L,Dairy,5,66
+2026-10-28,Amul Butter 100g,Dairy,3,58
+2026-10-28,Paneer 200g,Dairy,1,90
+2026-10-28,Curd 400g,Dairy,1,40
+2026-10-28,Coca-Cola 750ml,Beverages,7,40
+2026-10-28,Bisleri Water 1L,Beverages,6,20
+2026-10-28,Red Bull,Beverages,1,125
+2026-10-28,Colgate Toothpaste,Personal Care,2,95
+2026-10-28,Head & Shoulders,Personal Care,2,190
+2026-10-28,Surf Excel 1kg,Household,6,130
+2026-10-28,Vim Dishwash,Household,1,40
+2026-10-28,Harpic Cleaner,Household,1,95
+2026-10-28,Notebook,Stationery,2,50
+2026-10-28,Pen Pack,Stationery,4,60
+2026-10-28,Matchbox,Household,19,3
+2026-10-29,Basmati Rice 5kg,Grocery,3,620
+2026-10-29,Toor Dal 1kg,Grocery,1,160
+2026-10-29,Sugar 1kg,Grocery,3,48
+2026-10-29,Tata Salt 1kg,Grocery,10,28
+2026-10-29,Tea Powder 500g,Grocery,3,260
+2026-10-29,Maggi Noodles Pack,Snacks,9,14
+2026-10-29,Lays Chips,Snacks,10,20
+2026-10-29,Parle-G Biscuit,Snacks,9,10
+2026-10-29,Kurkure,Snacks,5,20
+2026-10-29,Amul Milk 1L,Dairy,10,66
+2026-10-29,Paneer 200g,Dairy,4,90
+2026-10-29,Curd 400g,Dairy,1,40
+2026-10-29,Coca-Cola 750ml,Beverages,7,40
+2026-10-29,Frooti 600ml,Beverages,6,35
+2026-10-29,Bisleri Water 1L,Beverages,11,20
+2026-10-29,Red Bull,Beverages,1,125
+2026-10-29,Dettol Soap,Personal Care,2,45
+2026-10-29,Colgate Toothpaste,Personal Care,8,95
+2026-10-29,Surf Excel 1kg,Household,1,130
+2026-10-29,Vim Dishwash,Household,1,40
+2026-10-29,Harpic Cleaner,Household,3,95
+2026-10-29,Pen Pack,Stationery,1,60
+2026-10-29,Candles Pack,Household,1,30
+2026-10-29,Matchbox,Household,20,3
+2026-10-30,Basmati Rice 5kg,Grocery,4,620
+2026-10-30,Toor Dal 1kg,Grocery,3,160
+2026-10-30,Sunflower Oil 1L,Grocery,9,145
+2026-10-30,Sugar 1kg,Grocery,7,48
+2026-10-30,Tea Powder 500g,Grocery,1,260
+2026-10-30,Maggi Noodles Pack,Snacks,7,14
+2026-10-30,Lays Chips,Snacks,11,20
+2026-10-30,Parle-G Biscuit,Snacks,17,10
+2026-10-30,Good Day Biscuit,Snacks,9,30
+2026-10-30,Kurkure,Snacks,4,20
+2026-10-30,Amul Milk 1L,Dairy,6,66
+2026-10-30,Amul Butter 100g,Dairy,1,58
+2026-10-30,Paneer 200g,Dairy,1,90
+2026-10-30,Curd 400g,Dairy,5,40
+2026-10-30,Coca-Cola 750ml,Beverages,6,40
+2026-10-30,Frooti 600ml,Beverages,2,35
+2026-10-30,Bisleri Water 1L,Beverages,11,20
+2026-10-30,Red Bull,Beverages,2,125
+2026-10-30,Dettol Soap,Personal Care,8,45
+2026-10-30,Colgate Toothpaste,Personal Care,4,95
+2026-10-30,Head & Shoulders,Personal Care,1,190
+2026-10-30,Surf Excel 1kg,Household,3,130
+2026-10-30,Vim Dishwash,Household,2,40
+2026-10-30,Harpic Cleaner,Household,2,95
+2026-10-30,Notebook,Stationery,3,50
+2026-10-30,Pen Pack,Stationery,1,60
+2026-10-30,Candles Pack,Household,1,30
+2026-10-30,Matchbox,Household,17,3
+2026-10-31,Basmati Rice 5kg,Grocery,6,620
+2026-10-31,Toor Dal 1kg,Grocery,3,160
+2026-10-31,Sugar 1kg,Grocery,6,48
+2026-10-31,Tata Salt 1kg,Grocery,2,28
+2026-10-31,Tea Powder 500g,Grocery,2,260
+2026-10-31,Maggi Noodles Pack,Snacks,16,14
+2026-10-31,Lays Chips,Snacks,14,20
+2026-10-31,Parle-G Biscuit,Snacks,10,10
+2026-10-31,Kurkure,Snacks,7,20
+2026-10-31,Amul Milk 1L,Dairy,10,66
+2026-10-31,Amul Butter 100g,Dairy,7,58
+2026-10-31,Paneer 200g,Dairy,3,90
+2026-10-31,Curd 400g,Dairy,4,40
+2026-10-31,Frooti 600ml,Beverages,2,35
+2026-10-31,Bisleri Water 1L,Beverages,4,20
+2026-10-31,Red Bull,Beverages,2,125
+2026-10-31,Colgate Toothpaste,Personal Care,2,95
+2026-10-31,Surf Excel 1kg,Household,2,130
+2026-10-31,Vim Dishwash,Household,4,40
+2026-10-31,Harpic Cleaner,Household,2,95
+2026-10-31,Notebook,Stationery,2,50
+2026-10-31,Pen Pack,Stationery,2,60
+2026-10-31,Candles Pack,Household,2,30
+2026-11-01,Aashirvaad Atta 10kg,Grocery,2,480
+2026-11-01,Toor Dal 1kg,Grocery,3,160
+2026-11-01,Sugar 1kg,Grocery,4,48
+2026-11-01,Tata Salt 1kg,Grocery,6,28
+2026-11-01,Tea Powder 500g,Grocery,3,260
+2026-11-01,Maggi Noodles Pack,Snacks,10,14
+2026-11-01,Lays Chips,Snacks,16,20
+2026-11-01,Parle-G Biscuit,Snacks,33,10
+2026-11-01,Good Day Biscuit,Snacks,11,30
+2026-11-01,Amul Butter 100g,Dairy,7,58
+2026-11-01,Paneer 200g,Dairy,3,90
+2026-11-01,Curd 400g,Dairy,2,40
+2026-11-01,Coca-Cola 750ml,Beverages,7,40
+2026-11-01,Frooti 600ml,Beverages,2,35
+2026-11-01,Red Bull,Beverages,2,125
+2026-11-01,Colgate Toothpaste,Personal Care,3,95
+2026-11-01,Head & Shoulders,Personal Care,2,190
+2026-11-01,Surf Excel 1kg,Household,2,130
+2026-11-01,Vim Dishwash,Household,4,40
+2026-11-01,Notebook,Stationery,6,50
+2026-11-01,Pen Pack,Stationery,2,60
+2026-11-01,Candles Pack,Household,3,30
+2026-11-01,Matchbox,Household,40,3
+2026-11-02,Basmati Rice 5kg,Grocery,1,620
+2026-11-02,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-02,Toor Dal 1kg,Grocery,1,160
+2026-11-02,Sunflower Oil 1L,Grocery,6,145
+2026-11-02,Sugar 1kg,Grocery,1,48
+2026-11-02,Tata Salt 1kg,Grocery,7,28
+2026-11-02,Tea Powder 500g,Grocery,2,260
+2026-11-02,Maggi Noodles Pack,Snacks,5,14
+2026-11-02,Lays Chips,Snacks,4,20
+2026-11-02,Parle-G Biscuit,Snacks,5,10
+2026-11-02,Good Day Biscuit,Snacks,9,30
+2026-11-02,Kurkure,Snacks,8,20
+2026-11-02,Amul Milk 1L,Dairy,8,66
+2026-11-02,Amul Butter 100g,Dairy,1,58
+2026-11-02,Paneer 200g,Dairy,1,90
+2026-11-02,Curd 400g,Dairy,6,40
+2026-11-02,Coca-Cola 750ml,Beverages,5,40
+2026-11-02,Frooti 600ml,Beverages,6,35
+2026-11-02,Bisleri Water 1L,Beverages,7,20
+2026-11-02,Dettol Soap,Personal Care,5,45
+2026-11-02,Colgate Toothpaste,Personal Care,1,95
+2026-11-02,Surf Excel 1kg,Household,3,130
+2026-11-02,Vim Dishwash,Household,2,40
+2026-11-02,Harpic Cleaner,Household,1,95
+2026-11-02,Notebook,Stationery,2,50
+2026-11-02,Candles Pack,Household,1,30
+2026-11-02,Matchbox,Household,11,3
+2026-11-03,Basmati Rice 5kg,Grocery,1,620
+2026-11-03,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-03,Toor Dal 1kg,Grocery,6,160
+2026-11-03,Sunflower Oil 1L,Grocery,1,145
+2026-11-03,Sugar 1kg,Grocery,2,48
+2026-11-03,Tea Powder 500g,Grocery,1,260
+2026-11-03,Maggi Noodles Pack,Snacks,6,14
+2026-11-03,Lays Chips,Snacks,4,20
+2026-11-03,Parle-G Biscuit,Snacks,18,10
+2026-11-03,Good Day Biscuit,Snacks,3,30
+2026-11-03,Amul Milk 1L,Dairy,9,66
+2026-11-03,Amul Butter 100g,Dairy,1,58
+2026-11-03,Paneer 200g,Dairy,1,90
+2026-11-03,Curd 400g,Dairy,1,40
+2026-11-03,Coca-Cola 750ml,Beverages,7,40
+2026-11-03,Frooti 600ml,Beverages,4,35
+2026-11-03,Dettol Soap,Personal Care,1,45
+2026-11-03,Colgate Toothpaste,Personal Care,1,95
+2026-11-03,Head & Shoulders,Personal Care,1,190
+2026-11-03,Surf Excel 1kg,Household,1,130
+2026-11-03,Vim Dishwash,Household,2,40
+2026-11-03,Harpic Cleaner,Household,3,95
+2026-11-03,Pen Pack,Stationery,2,60
+2026-11-03,Candles Pack,Household,1,30
+2026-11-04,Basmati Rice 5kg,Grocery,2,620
+2026-11-04,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-04,Toor Dal 1kg,Grocery,4,160
+2026-11-04,Sunflower Oil 1L,Grocery,1,145
+2026-11-04,Sugar 1kg,Grocery,1,48
+2026-11-04,Tata Salt 1kg,Grocery,5,28
+2026-11-04,Tea Powder 500g,Grocery,2,260
+2026-11-04,Maggi Noodles Pack,Snacks,13,14
+2026-11-04,Lays Chips,Snacks,1,20
+2026-11-04,Good Day Biscuit,Snacks,10,30
+2026-11-04,Kurkure,Snacks,7,20
+2026-11-04,Amul Milk 1L,Dairy,5,66
+2026-11-04,Amul Butter 100g,Dairy,3,58
+2026-11-04,Paneer 200g,Dairy,2,90
+2026-11-04,Curd 400g,Dairy,4,40
+2026-11-04,Coca-Cola 750ml,Beverages,4,40
+2026-11-04,Bisleri Water 1L,Beverages,11,20
+2026-11-04,Red Bull,Beverages,1,125
+2026-11-04,Dettol Soap,Personal Care,5,45
+2026-11-04,Colgate Toothpaste,Personal Care,5,95
+2026-11-04,Head & Shoulders,Personal Care,1,190
+2026-11-04,Surf Excel 1kg,Household,1,130
+2026-11-04,Vim Dishwash,Household,5,40
+2026-11-04,Harpic Cleaner,Household,1,95
+2026-11-04,Notebook,Stationery,1,50
+2026-11-04,Pen Pack,Stationery,4,60
+2026-11-04,Candles Pack,Household,1,30
+2026-11-05,Basmati Rice 5kg,Grocery,2,620
+2026-11-05,Aashirvaad Atta 10kg,Grocery,5,480
+2026-11-05,Toor Dal 1kg,Grocery,3,160
+2026-11-05,Sunflower Oil 1L,Grocery,1,145
+2026-11-05,Sugar 1kg,Grocery,7,48
+2026-11-05,Tata Salt 1kg,Grocery,1,28
+2026-11-05,Tea Powder 500g,Grocery,1,260
+2026-11-05,Maggi Noodles Pack,Snacks,10,14
+2026-11-05,Parle-G Biscuit,Snacks,6,10
+2026-11-05,Good Day Biscuit,Snacks,1,30
+2026-11-05,Kurkure,Snacks,9,20
+2026-11-05,Amul Milk 1L,Dairy,9,66
+2026-11-05,Amul Butter 100g,Dairy,1,58
+2026-11-05,Paneer 200g,Dairy,2,90
+2026-11-05,Curd 400g,Dairy,2,40
+2026-11-05,Coca-Cola 750ml,Beverages,1,40
+2026-11-05,Bisleri Water 1L,Beverages,10,20
+2026-11-05,Red Bull,Beverages,1,125
+2026-11-05,Dettol Soap,Personal Care,5,45
+2026-11-05,Colgate Toothpaste,Personal Care,3,95
+2026-11-05,Head & Shoulders,Personal Care,1,190
+2026-11-05,Surf Excel 1kg,Household,2,130
+2026-11-05,Notebook,Stationery,1,50
+2026-11-05,Pen Pack,Stationery,1,60
+2026-11-05,Candles Pack,Household,1,30
+2026-11-05,Matchbox,Household,13,3
+2026-11-06,Basmati Rice 5kg,Grocery,1,620
+2026-11-06,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-06,Toor Dal 1kg,Grocery,1,160
+2026-11-06,Sunflower Oil 1L,Grocery,3,145
+2026-11-06,Sugar 1kg,Grocery,6,48
+2026-11-06,Tea Powder 500g,Grocery,1,260
+2026-11-06,Maggi Noodles Pack,Snacks,15,14
+2026-11-06,Lays Chips,Snacks,7,20
+2026-11-06,Parle-G Biscuit,Snacks,12,10
+2026-11-06,Good Day Biscuit,Snacks,4,30
+2026-11-06,Kurkure,Snacks,6,20
+2026-11-06,Amul Milk 1L,Dairy,7,66
+2026-11-06,Amul Butter 100g,Dairy,1,58
+2026-11-06,Paneer 200g,Dairy,2,90
+2026-11-06,Curd 400g,Dairy,5,40
+2026-11-06,Coca-Cola 750ml,Beverages,2,40
+2026-11-06,Frooti 600ml,Beverages,3,35
+2026-11-06,Bisleri Water 1L,Beverages,12,20
+2026-11-06,Red Bull,Beverages,1,125
+2026-11-06,Dettol Soap,Personal Care,3,45
+2026-11-06,Colgate Toothpaste,Personal Care,2,95
+2026-11-06,Head & Shoulders,Personal Care,2,190
+2026-11-06,Surf Excel 1kg,Household,3,130
+2026-11-06,Vim Dishwash,Household,1,40
+2026-11-06,Harpic Cleaner,Household,2,95
+2026-11-06,Notebook,Stationery,6,50
+2026-11-06,Pen Pack,Stationery,1,60
+2026-11-06,Matchbox,Household,19,3
+2026-11-07,Basmati Rice 5kg,Grocery,4,620
+2026-11-07,Aashirvaad Atta 10kg,Grocery,2,480
+2026-11-07,Toor Dal 1kg,Grocery,4,160
+2026-11-07,Sunflower Oil 1L,Grocery,3,145
+2026-11-07,Sugar 1kg,Grocery,8,48
+2026-11-07,Tata Salt 1kg,Grocery,10,28
+2026-11-07,Tea Powder 500g,Grocery,6,260
+2026-11-07,Maggi Noodles Pack,Snacks,16,14
+2026-11-07,Lays Chips,Snacks,17,20
+2026-11-07,Parle-G Biscuit,Snacks,4,10
+2026-11-07,Kurkure,Snacks,4,20
+2026-11-07,Paneer 200g,Dairy,2,90
+2026-11-07,Curd 400g,Dairy,3,40
+2026-11-07,Coca-Cola 750ml,Beverages,10,40
+2026-11-07,Frooti 600ml,Beverages,2,35
+2026-11-07,Bisleri Water 1L,Beverages,8,20
+2026-11-07,Red Bull,Beverages,2,125
+2026-11-07,Colgate Toothpaste,Personal Care,4,95
+2026-11-07,Head & Shoulders,Personal Care,2,190
+2026-11-07,Vim Dishwash,Household,2,40
+2026-11-07,Harpic Cleaner,Household,2,95
+2026-11-07,Notebook,Stationery,3,50
+2026-11-07,Matchbox,Household,11,3
+2026-11-08,Basmati Rice 5kg,Grocery,4,620
+2026-11-08,Aashirvaad Atta 10kg,Grocery,2,480
+2026-11-08,Toor Dal 1kg,Grocery,2,160
+2026-11-08,Sunflower Oil 1L,Grocery,4,145
+2026-11-08,Sugar 1kg,Grocery,11,48
+2026-11-08,Maggi Noodles Pack,Snacks,7,14
+2026-11-08,Lays Chips,Snacks,3,20
+2026-11-08,Parle-G Biscuit,Snacks,25,10
+2026-11-08,Good Day Biscuit,Snacks,10,30
+2026-11-08,Kurkure,Snacks,8,20
+2026-11-08,Amul Milk 1L,Dairy,17,66
+2026-11-08,Amul Butter 100g,Dairy,3,58
+2026-11-08,Paneer 200g,Dairy,7,90
+2026-11-08,Curd 400g,Dairy,6,40
+2026-11-08,Coca-Cola 750ml,Beverages,3,40
+2026-11-08,Bisleri Water 1L,Beverages,17,20
+2026-11-08,Red Bull,Beverages,2,125
+2026-11-08,Colgate Toothpaste,Personal Care,4,95
+2026-11-08,Head & Shoulders,Personal Care,2,190
+2026-11-08,Surf Excel 1kg,Household,2,130
+2026-11-08,Vim Dishwash,Household,2,40
+2026-11-08,Harpic Cleaner,Household,2,95
+2026-11-08,Notebook,Stationery,6,50
+2026-11-08,Pen Pack,Stationery,3,60
+2026-11-08,Candles Pack,Household,2,30
+2026-11-08,Matchbox,Household,30,3
+2026-11-09,Basmati Rice 5kg,Grocery,1,620
+2026-11-09,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-09,Toor Dal 1kg,Grocery,4,160
+2026-11-09,Sunflower Oil 1L,Grocery,1,145
+2026-11-09,Sugar 1kg,Grocery,7,48
+2026-11-09,Tata Salt 1kg,Grocery,5,28
+2026-11-09,Tea Powder 500g,Grocery,3,260
+2026-11-09,Maggi Noodles Pack,Snacks,3,14
+2026-11-09,Lays Chips,Snacks,16,20
+2026-11-09,Parle-G Biscuit,Snacks,21,10
+2026-11-09,Good Day Biscuit,Snacks,7,30
+2026-11-09,Amul Milk 1L,Dairy,7,66
+2026-11-09,Amul Butter 100g,Dairy,5,58
+2026-11-09,Curd 400g,Dairy,1,40
+2026-11-09,Coca-Cola 750ml,Beverages,9,40
+2026-11-09,Frooti 600ml,Beverages,4,35
+2026-11-09,Red Bull,Beverages,1,125
+2026-11-09,Dettol Soap,Personal Care,7,45
+2026-11-09,Colgate Toothpaste,Personal Care,5,95
+2026-11-09,Vim Dishwash,Household,5,40
+2026-11-09,Notebook,Stationery,3,50
+2026-11-09,Pen Pack,Stationery,1,60
+2026-11-09,Candles Pack,Household,1,30
+2026-11-09,Matchbox,Household,13,3
+2026-11-10,Basmati Rice 5kg,Grocery,2,620
+2026-11-10,Aashirvaad Atta 10kg,Grocery,5,480
+2026-11-10,Toor Dal 1kg,Grocery,6,160
+2026-11-10,Sunflower Oil 1L,Grocery,4,145
+2026-11-10,Sugar 1kg,Grocery,8,48
+2026-11-10,Tata Salt 1kg,Grocery,9,28
+2026-11-10,Tea Powder 500g,Grocery,5,260
+2026-11-10,Maggi Noodles Pack,Snacks,18,14
+2026-11-10,Lays Chips,Snacks,12,20
+2026-11-10,Parle-G Biscuit,Snacks,17,10
+2026-11-10,Good Day Biscuit,Snacks,7,30
+2026-11-10,Kurkure,Snacks,7,20
+2026-11-10,Amul Milk 1L,Dairy,9,66
+2026-11-10,Paneer 200g,Dairy,3,90
+2026-11-10,Curd 400g,Dairy,3,40
+2026-11-10,Coca-Cola 750ml,Beverages,5,40
+2026-11-10,Frooti 600ml,Beverages,1,35
+2026-11-10,Bisleri Water 1L,Beverages,7,20
+2026-11-10,Red Bull,Beverages,1,125
+2026-11-10,Dettol Soap,Personal Care,1,45
+2026-11-10,Colgate Toothpaste,Personal Care,5,95
+2026-11-10,Head & Shoulders,Personal Care,1,190
+2026-11-10,Surf Excel 1kg,Household,1,130
+2026-11-10,Vim Dishwash,Household,1,40
+2026-11-10,Notebook,Stationery,3,50
+2026-11-10,Pen Pack,Stationery,1,60
+2026-11-10,Candles Pack,Household,1,30
+2026-11-10,Matchbox,Household,23,3
+2026-11-11,Basmati Rice 5kg,Grocery,1,620
+2026-11-11,Aashirvaad Atta 10kg,Grocery,5,480
+2026-11-11,Sunflower Oil 1L,Grocery,7,145
+2026-11-11,Sugar 1kg,Grocery,1,48
+2026-11-11,Tata Salt 1kg,Grocery,5,28
+2026-11-11,Tea Powder 500g,Grocery,3,260
+2026-11-11,Maggi Noodles Pack,Snacks,18,14
+2026-11-11,Lays Chips,Snacks,1,20
+2026-11-11,Parle-G Biscuit,Snacks,14,10
+2026-11-11,Good Day Biscuit,Snacks,1,30
+2026-11-11,Kurkure,Snacks,10,20
+2026-11-11,Amul Milk 1L,Dairy,10,66
+2026-11-11,Amul Butter 100g,Dairy,1,58
+2026-11-11,Curd 400g,Dairy,4,40
+2026-11-11,Coca-Cola 750ml,Beverages,2,40
+2026-11-11,Bisleri Water 1L,Beverages,3,20
+2026-11-11,Dettol Soap,Personal Care,4,45
+2026-11-11,Colgate Toothpaste,Personal Care,2,95
+2026-11-11,Head & Shoulders,Personal Care,1,190
+2026-11-11,Surf Excel 1kg,Household,2,130
+2026-11-11,Vim Dishwash,Household,4,40
+2026-11-11,Harpic Cleaner,Household,1,95
+2026-11-11,Notebook,Stationery,1,50
+2026-11-11,Pen Pack,Stationery,1,60
+2026-11-11,Candles Pack,Household,1,30
+2026-11-11,Matchbox,Household,18,3
+2026-11-12,Basmati Rice 5kg,Grocery,2,620
+2026-11-12,Aashirvaad Atta 10kg,Grocery,8,480
+2026-11-12,Toor Dal 1kg,Grocery,1,160
+2026-11-12,Sunflower Oil 1L,Grocery,1,145
+2026-11-12,Sugar 1kg,Grocery,6,48
+2026-11-12,Tata Salt 1kg,Grocery,6,28
+2026-11-12,Tea Powder 500g,Grocery,2,260
+2026-11-12,Maggi Noodles Pack,Snacks,11,14
+2026-11-12,Parle-G Biscuit,Snacks,10,10
+2026-11-12,Good Day Biscuit,Snacks,10,30
+2026-11-12,Kurkure,Snacks,4,20
+2026-11-12,Amul Milk 1L,Dairy,10,66
+2026-11-12,Amul Butter 100g,Dairy,2,58
+2026-11-12,Curd 400g,Dairy,1,40
+2026-11-12,Coca-Cola 750ml,Beverages,9,40
+2026-11-12,Frooti 600ml,Beverages,5,35
+2026-11-12,Red Bull,Beverages,1,125
+2026-11-12,Dettol Soap,Personal Care,1,45
+2026-11-12,Colgate Toothpaste,Personal Care,3,95
+2026-11-12,Head & Shoulders,Personal Care,1,190
+2026-11-12,Surf Excel 1kg,Household,1,130
+2026-11-12,Vim Dishwash,Household,1,40
+2026-11-12,Harpic Cleaner,Household,2,95
+2026-11-12,Notebook,Stationery,1,50
+2026-11-12,Pen Pack,Stationery,1,60
+2026-11-12,Candles Pack,Household,1,30
+2026-11-13,Basmati Rice 5kg,Grocery,5,620
+2026-11-13,Aashirvaad Atta 10kg,Grocery,2,480
+2026-11-13,Toor Dal 1kg,Grocery,2,160
+2026-11-13,Sunflower Oil 1L,Grocery,1,145
+2026-11-13,Sugar 1kg,Grocery,6,48
+2026-11-13,Tata Salt 1kg,Grocery,7,28
+2026-11-13,Tea Powder 500g,Grocery,1,260
+2026-11-13,Maggi Noodles Pack,Snacks,15,14
+2026-11-13,Lays Chips,Snacks,8,20
+2026-11-13,Parle-G Biscuit,Snacks,18,10
+2026-11-13,Good Day Biscuit,Snacks,1,30
+2026-11-13,Kurkure,Snacks,7,20
+2026-11-13,Amul Milk 1L,Dairy,8,66
+2026-11-13,Amul Butter 100g,Dairy,1,58
+2026-11-13,Paneer 200g,Dairy,3,90
+2026-11-13,Curd 400g,Dairy,4,40
+2026-11-13,Coca-Cola 750ml,Beverages,6,40
+2026-11-13,Frooti 600ml,Beverages,6,35
+2026-11-13,Bisleri Water 1L,Beverages,6,20
+2026-11-13,Red Bull,Beverages,1,125
+2026-11-13,Dettol Soap,Personal Care,1,45
+2026-11-13,Colgate Toothpaste,Personal Care,3,95
+2026-11-13,Head & Shoulders,Personal Care,1,190
+2026-11-13,Surf Excel 1kg,Household,5,130
+2026-11-13,Pen Pack,Stationery,3,60
+2026-11-13,Candles Pack,Household,1,30
+2026-11-13,Matchbox,Household,20,3
+2026-11-14,Basmati Rice 5kg,Grocery,3,620
+2026-11-14,Aashirvaad Atta 10kg,Grocery,7,480
+2026-11-14,Toor Dal 1kg,Grocery,2,160
+2026-11-14,Sunflower Oil 1L,Grocery,2,145
+2026-11-14,Sugar 1kg,Grocery,7,48
+2026-11-14,Tata Salt 1kg,Grocery,6,28
+2026-11-14,Maggi Noodles Pack,Snacks,15,14
+2026-11-14,Lays Chips,Snacks,17,20
+2026-11-14,Parle-G Biscuit,Snacks,17,10
+2026-11-14,Good Day Biscuit,Snacks,2,30
+2026-11-14,Kurkure,Snacks,8,20
+2026-11-14,Amul Milk 1L,Dairy,2,66
+2026-11-14,Amul Butter 100g,Dairy,3,58
+2026-11-14,Paneer 200g,Dairy,3,90
+2026-11-14,Curd 400g,Dairy,2,40
+2026-11-14,Frooti 600ml,Beverages,7,35
+2026-11-14,Bisleri Water 1L,Beverages,8,20
+2026-11-14,Red Bull,Beverages,2,125
+2026-11-14,Dettol Soap,Personal Care,3,45
+2026-11-14,Colgate Toothpaste,Personal Care,2,95
+2026-11-14,Head & Shoulders,Personal Care,2,190
+2026-11-14,Surf Excel 1kg,Household,2,130
+2026-11-14,Vim Dishwash,Household,2,40
+2026-11-14,Harpic Cleaner,Household,6,95
+2026-11-14,Notebook,Stationery,3,50
+2026-11-14,Pen Pack,Stationery,2,60
+2026-11-14,Candles Pack,Household,2,30
+2026-11-15,Basmati Rice 5kg,Grocery,6,620
+2026-11-15,Aashirvaad Atta 10kg,Grocery,8,480
+2026-11-15,Sunflower Oil 1L,Grocery,6,145
+2026-11-15,Sugar 1kg,Grocery,16,48
+2026-11-15,Tata Salt 1kg,Grocery,4,28
+2026-11-15,Tea Powder 500g,Grocery,6,260
+2026-11-15,Maggi Noodles Pack,Snacks,19,14
+2026-11-15,Lays Chips,Snacks,17,20
+2026-11-15,Parle-G Biscuit,Snacks,16,10
+2026-11-15,Good Day Biscuit,Snacks,11,30
+2026-11-15,Kurkure,Snacks,10,20
+2026-11-15,Amul Milk 1L,Dairy,11,66
+2026-11-15,Paneer 200g,Dairy,3,90
+2026-11-15,Curd 400g,Dairy,6,40
+2026-11-15,Frooti 600ml,Beverages,6,35
+2026-11-15,Bisleri Water 1L,Beverages,14,20
+2026-11-15,Red Bull,Beverages,2,125
+2026-11-15,Dettol Soap,Personal Care,7,45
+2026-11-15,Surf Excel 1kg,Household,6,130
+2026-11-15,Vim Dishwash,Household,3,40
+2026-11-15,Notebook,Stationery,4,50
+2026-11-15,Pen Pack,Stationery,2,60
+2026-11-16,Basmati Rice 5kg,Grocery,1,620
+2026-11-16,Aashirvaad Atta 10kg,Grocery,2,480
+2026-11-16,Toor Dal 1kg,Grocery,1,160
+2026-11-16,Sunflower Oil 1L,Grocery,3,145
+2026-11-16,Sugar 1kg,Grocery,1,48
+2026-11-16,Maggi Noodles Pack,Snacks,5,14
+2026-11-16,Lays Chips,Snacks,11,20
+2026-11-16,Parle-G Biscuit,Snacks,7,10
+2026-11-16,Good Day Biscuit,Snacks,4,30
+2026-11-16,Kurkure,Snacks,8,20
+2026-11-16,Amul Milk 1L,Dairy,6,66
+2026-11-16,Amul Butter 100g,Dairy,1,58
+2026-11-16,Paneer 200g,Dairy,1,90
+2026-11-16,Curd 400g,Dairy,3,40
+2026-11-16,Coca-Cola 750ml,Beverages,1,40
+2026-11-16,Frooti 600ml,Beverages,4,35
+2026-11-16,Bisleri Water 1L,Beverages,12,20
+2026-11-16,Red Bull,Beverages,3,125
+2026-11-16,Dettol Soap,Personal Care,1,45
+2026-11-16,Colgate Toothpaste,Personal Care,4,95
+2026-11-16,Head & Shoulders,Personal Care,3,190
+2026-11-16,Surf Excel 1kg,Household,1,130
+2026-11-16,Vim Dishwash,Household,1,40
+2026-11-16,Harpic Cleaner,Household,2,95
+2026-11-16,Notebook,Stationery,2,50
+2026-11-16,Pen Pack,Stationery,2,60
+2026-11-16,Candles Pack,Household,1,30
+2026-11-16,Matchbox,Household,22,3
+2026-11-17,Basmati Rice 5kg,Grocery,1,620
+2026-11-17,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-17,Toor Dal 1kg,Grocery,1,160
+2026-11-17,Sunflower Oil 1L,Grocery,1,145
+2026-11-17,Sugar 1kg,Grocery,9,48
+2026-11-17,Tata Salt 1kg,Grocery,6,28
+2026-11-17,Tea Powder 500g,Grocery,5,260
+2026-11-17,Maggi Noodles Pack,Snacks,8,14
+2026-11-17,Lays Chips,Snacks,3,20
+2026-11-17,Good Day Biscuit,Snacks,1,30
+2026-11-17,Kurkure,Snacks,5,20
+2026-11-17,Amul Milk 1L,Dairy,9,66
+2026-11-17,Amul Butter 100g,Dairy,4,58
+2026-11-17,Paneer 200g,Dairy,1,90
+2026-11-17,Curd 400g,Dairy,5,40
+2026-11-17,Coca-Cola 750ml,Beverages,4,40
+2026-11-17,Frooti 600ml,Beverages,4,35
+2026-11-17,Bisleri Water 1L,Beverages,8,20
+2026-11-17,Red Bull,Beverages,1,125
+2026-11-17,Dettol Soap,Personal Care,3,45
+2026-11-17,Colgate Toothpaste,Personal Care,2,95
+2026-11-17,Head & Shoulders,Personal Care,1,190
+2026-11-17,Harpic Cleaner,Household,1,95
+2026-11-17,Notebook,Stationery,3,50
+2026-11-17,Pen Pack,Stationery,1,60
+2026-11-17,Candles Pack,Household,1,30
+2026-11-17,Matchbox,Household,18,3
+2026-11-18,Basmati Rice 5kg,Grocery,4,620
+2026-11-18,Aashirvaad Atta 10kg,Grocery,2,480
+2026-11-18,Toor Dal 1kg,Grocery,6,160
+2026-11-18,Sunflower Oil 1L,Grocery,2,145
+2026-11-18,Tata Salt 1kg,Grocery,5,28
+2026-11-18,Tea Powder 500g,Grocery,3,260
+2026-11-18,Maggi Noodles Pack,Snacks,16,14
+2026-11-18,Lays Chips,Snacks,8,20
+2026-11-18,Parle-G Biscuit,Snacks,23,10
+2026-11-18,Good Day Biscuit,Snacks,3,30
+2026-11-18,Kurkure,Snacks,4,20
+2026-11-18,Amul Milk 1L,Dairy,7,66
+2026-11-18,Amul Butter 100g,Dairy,1,58
+2026-11-18,Paneer 200g,Dairy,1,90
+2026-11-18,Curd 400g,Dairy,2,40
+2026-11-18,Coca-Cola 750ml,Beverages,7,40
+2026-11-18,Frooti 600ml,Beverages,6,35
+2026-11-18,Bisleri Water 1L,Beverages,3,20
+2026-11-18,Red Bull,Beverages,1,125
+2026-11-18,Dettol Soap,Personal Care,3,45
+2026-11-18,Colgate Toothpaste,Personal Care,1,95
+2026-11-18,Head & Shoulders,Personal Care,1,190
+2026-11-18,Vim Dishwash,Household,1,40
+2026-11-18,Harpic Cleaner,Household,1,95
+2026-11-18,Notebook,Stationery,1,50
+2026-11-18,Pen Pack,Stationery,1,60
+2026-11-18,Candles Pack,Household,1,30
+2026-11-19,Basmati Rice 5kg,Grocery,2,620
+2026-11-19,Aashirvaad Atta 10kg,Grocery,4,480
+2026-11-19,Toor Dal 1kg,Grocery,1,160
+2026-11-19,Sunflower Oil 1L,Grocery,3,145
+2026-11-19,Sugar 1kg,Grocery,9,48
+2026-11-19,Tea Powder 500g,Grocery,5,260
+2026-11-19,Maggi Noodles Pack,Snacks,14,14
+2026-11-19,Lays Chips,Snacks,10,20
+2026-11-19,Parle-G Biscuit,Snacks,10,10
+2026-11-19,Good Day Biscuit,Snacks,1,30
+2026-11-19,Kurkure,Snacks,8,20
+2026-11-19,Amul Milk 1L,Dairy,8,66
+2026-11-19,Amul Butter 100g,Dairy,1,58
+2026-11-19,Paneer 200g,Dairy,1,90
+2026-11-19,Curd 400g,Dairy,2,40
+2026-11-19,Coca-Cola 750ml,Beverages,1,40
+2026-11-19,Frooti 600ml,Beverages,9,35
+2026-11-19,Bisleri Water 1L,Beverages,3,20
+2026-11-19,Red Bull,Beverages,1,125
+2026-11-19,Dettol Soap,Personal Care,4,45
+2026-11-19,Colgate Toothpaste,Personal Care,6,95
+2026-11-19,Head & Shoulders,Personal Care,1,190
+2026-11-19,Surf Excel 1kg,Household,1,130
+2026-11-19,Vim Dishwash,Household,1,40
+2026-11-19,Harpic Cleaner,Household,1,95
+2026-11-19,Notebook,Stationery,1,50
+2026-11-19,Pen Pack,Stationery,4,60
+2026-11-19,Candles Pack,Household,2,30
+2026-11-19,Matchbox,Household,17,3
+2026-11-20,Basmati Rice 5kg,Grocery,2,620
+2026-11-20,Aashirvaad Atta 10kg,Grocery,4,480
+2026-11-20,Toor Dal 1kg,Grocery,4,160
+2026-11-20,Sunflower Oil 1L,Grocery,5,145
+2026-11-20,Sugar 1kg,Grocery,9,48
+2026-11-20,Tata Salt 1kg,Grocery,7,28
+2026-11-20,Maggi Noodles Pack,Snacks,12,14
+2026-11-20,Lays Chips,Snacks,7,20
+2026-11-20,Good Day Biscuit,Snacks,1,30
+2026-11-20,Amul Milk 1L,Dairy,5,66
+2026-11-20,Amul Butter 100g,Dairy,4,58
+2026-11-20,Paneer 200g,Dairy,2,90
+2026-11-20,Coca-Cola 750ml,Beverages,5,40
+2026-11-20,Frooti 600ml,Beverages,3,35
+2026-11-20,Bisleri Water 1L,Beverages,11,20
+2026-11-20,Red Bull,Beverages,1,125
+2026-11-20,Colgate Toothpaste,Personal Care,2,95
+2026-11-20,Head & Shoulders,Personal Care,1,190
+2026-11-20,Surf Excel 1kg,Household,1,130
+2026-11-20,Vim Dishwash,Household,4,40
+2026-11-20,Harpic Cleaner,Household,1,95
+2026-11-20,Notebook,Stationery,2,50
+2026-11-20,Matchbox,Household,6,3
+2026-11-21,Basmati Rice 5kg,Grocery,6,620
+2026-11-21,Aashirvaad Atta 10kg,Grocery,2,480
+2026-11-21,Toor Dal 1kg,Grocery,2,160
+2026-11-21,Sunflower Oil 1L,Grocery,7,145
+2026-11-21,Sugar 1kg,Grocery,10,48
+2026-11-21,Tata Salt 1kg,Grocery,4,28
+2026-11-21,Maggi Noodles Pack,Snacks,14,14
+2026-11-21,Lays Chips,Snacks,21,20
+2026-11-21,Good Day Biscuit,Snacks,7,30
+2026-11-21,Kurkure,Snacks,2,20
+2026-11-21,Amul Milk 1L,Dairy,2,66
+2026-11-21,Amul Butter 100g,Dairy,7,58
+2026-11-21,Paneer 200g,Dairy,2,90
+2026-11-21,Curd 400g,Dairy,8,40
+2026-11-21,Coca-Cola 750ml,Beverages,10,40
+2026-11-21,Frooti 600ml,Beverages,2,35
+2026-11-21,Red Bull,Beverages,2,125
+2026-11-21,Dettol Soap,Personal Care,2,45
+2026-11-21,Head & Shoulders,Personal Care,2,190
+2026-11-21,Surf Excel 1kg,Household,3,130
+2026-11-21,Vim Dishwash,Household,4,40
+2026-11-21,Harpic Cleaner,Household,2,95
+2026-11-21,Notebook,Stationery,4,50
+2026-11-21,Pen Pack,Stationery,3,60
+2026-11-21,Candles Pack,Household,2,30
+2026-11-21,Matchbox,Household,25,3
+2026-11-22,Basmati Rice 5kg,Grocery,6,620
+2026-11-22,Aashirvaad Atta 10kg,Grocery,7,480
+2026-11-22,Toor Dal 1kg,Grocery,6,160
+2026-11-22,Sunflower Oil 1L,Grocery,4,145
+2026-11-22,Tata Salt 1kg,Grocery,14,28
+2026-11-22,Tea Powder 500g,Grocery,2,260
+2026-11-22,Lays Chips,Snacks,15,20
+2026-11-22,Parle-G Biscuit,Snacks,23,10
+2026-11-22,Good Day Biscuit,Snacks,2,30
+2026-11-22,Amul Milk 1L,Dairy,10,66
+2026-11-22,Amul Butter 100g,Dairy,2,58
+2026-11-22,Curd 400g,Dairy,6,40
+2026-11-22,Coca-Cola 750ml,Beverages,7,40
+2026-11-22,Frooti 600ml,Beverages,4,35
+2026-11-22,Bisleri Water 1L,Beverages,10,20
+2026-11-22,Red Bull,Beverages,2,125
+2026-11-22,Dettol Soap,Personal Care,7,45
+2026-11-22,Colgate Toothpaste,Personal Care,2,95
+2026-11-22,Head & Shoulders,Personal Care,2,190
+2026-11-22,Surf Excel 1kg,Household,2,130
+2026-11-22,Notebook,Stationery,2,50
+2026-11-22,Candles Pack,Household,3,30
+2026-11-22,Matchbox,Household,14,3
+2026-11-23,Basmati Rice 5kg,Grocery,6,620
+2026-11-23,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-23,Toor Dal 1kg,Grocery,2,160
+2026-11-23,Tata Salt 1kg,Grocery,6,28
+2026-11-23,Maggi Noodles Pack,Snacks,6,14
+2026-11-23,Lays Chips,Snacks,10,20
+2026-11-23,Good Day Biscuit,Snacks,2,30
+2026-11-23,Kurkure,Snacks,1,20
+2026-11-23,Paneer 200g,Dairy,1,90
+2026-11-23,Coca-Cola 750ml,Beverages,7,40
+2026-11-23,Frooti 600ml,Beverages,7,35
+2026-11-23,Bisleri Water 1L,Beverages,5,20
+2026-11-23,Red Bull,Beverages,1,125
+2026-11-23,Dettol Soap,Personal Care,1,45
+2026-11-23,Colgate Toothpaste,Personal Care,2,95
+2026-11-23,Head & Shoulders,Personal Care,1,190
+2026-11-23,Surf Excel 1kg,Household,4,130
+2026-11-23,Vim Dishwash,Household,2,40
+2026-11-23,Harpic Cleaner,Household,3,95
+2026-11-23,Notebook,Stationery,3,50
+2026-11-23,Pen Pack,Stationery,1,60
+2026-11-23,Candles Pack,Household,1,30
+2026-11-23,Matchbox,Household,4,3
+2026-11-24,Basmati Rice 5kg,Grocery,6,620
+2026-11-24,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-24,Sunflower Oil 1L,Grocery,4,145
+2026-11-24,Sugar 1kg,Grocery,5,48
+2026-11-24,Tata Salt 1kg,Grocery,8,28
+2026-11-24,Tea Powder 500g,Grocery,3,260
+2026-11-24,Lays Chips,Snacks,7,20
+2026-11-24,Parle-G Biscuit,Snacks,8,10
+2026-11-24,Good Day Biscuit,Snacks,1,30
+2026-11-24,Kurkure,Snacks,8,20
+2026-11-24,Amul Milk 1L,Dairy,6,66
+2026-11-24,Amul Butter 100g,Dairy,3,58
+2026-11-24,Paneer 200g,Dairy,1,90
+2026-11-24,Curd 400g,Dairy,2,40
+2026-11-24,Coca-Cola 750ml,Beverages,7,40
+2026-11-24,Bisleri Water 1L,Beverages,7,20
+2026-11-24,Red Bull,Beverages,1,125
+2026-11-24,Dettol Soap,Personal Care,2,45
+2026-11-24,Colgate Toothpaste,Personal Care,1,95
+2026-11-24,Head & Shoulders,Personal Care,1,190
+2026-11-24,Surf Excel 1kg,Household,1,130
+2026-11-24,Vim Dishwash,Household,3,40
+2026-11-24,Harpic Cleaner,Household,2,95
+2026-11-24,Notebook,Stationery,5,50
+2026-11-24,Pen Pack,Stationery,3,60
+2026-11-24,Candles Pack,Household,1,30
+2026-11-24,Matchbox,Household,23,3
+2026-11-25,Basmati Rice 5kg,Grocery,2,620
+2026-11-25,Aashirvaad Atta 10kg,Grocery,1,480
+2026-11-25,Toor Dal 1kg,Grocery,1,160
+2026-11-25,Sugar 1kg,Grocery,1,48
+2026-11-25,Tata Salt 1kg,Grocery,10,28
+2026-11-25,Tea Powder 500g,Grocery,1,260
+2026-11-25,Lays Chips,Snacks,4,20
+2026-11-25,Parle-G Biscuit,Snacks,13,10
+2026-11-25,Kurkure,Snacks,7,20
+2026-11-25,Amul Milk 1L,Dairy,4,66
+2026-11-25,Amul Butter 100g,Dairy,4,58
+2026-11-25,Paneer 200g,Dairy,2,90
+2026-11-25,Curd 400g,Dairy,1,40
+2026-11-25,Frooti 600ml,Beverages,1,35
+2026-11-25,Bisleri Water 1L,Beverages,8,20
+2026-11-25,Red Bull,Beverages,1,125
+2026-11-25,Dettol Soap,Personal Care,1,45
+2026-11-25,Colgate Toothpaste,Personal Care,1,95
+2026-11-25,Head & Shoulders,Personal Care,3,190
+2026-11-25,Surf Excel 1kg,Household,1,130
+2026-11-25,Vim Dishwash,Household,6,40
+2026-11-25,Harpic Cleaner,Household,2,95
+2026-11-25,Notebook,Stationery,2,50
+2026-11-25,Pen Pack,Stationery,2,60
+2026-11-25,Candles Pack,Household,1,30
+2026-11-25,Matchbox,Household,15,3
+2026-11-26,Toor Dal 1kg,Grocery,1,160
+2026-11-26,Sugar 1kg,Grocery,7,48
+2026-11-26,Tata Salt 1kg,Grocery,4,28
+2026-11-26,Tea Powder 500g,Grocery,3,260
+2026-11-26,Maggi Noodles Pack,Snacks,6,14
+2026-11-26,Parle-G Biscuit,Snacks,1,10
+2026-11-26,Good Day Biscuit,Snacks,1,30
+2026-11-26,Kurkure,Snacks,6,20
+2026-11-26,Amul Milk 1L,Dairy,7,66
+2026-11-26,Amul Butter 100g,Dairy,3,58
+2026-11-26,Paneer 200g,Dairy,2,90
+2026-11-26,Curd 400g,Dairy,1,40
+2026-11-26,Coca-Cola 750ml,Beverages,1,40
+2026-11-26,Bisleri Water 1L,Beverages,5,20
+2026-11-26,Red Bull,Beverages,1,125
+2026-11-26,Head & Shoulders,Personal Care,1,190
+2026-11-26,Surf Excel 1kg,Household,3,130
+2026-11-26,Vim Dishwash,Household,2,40
+2026-11-26,Harpic Cleaner,Household,1,95
+2026-11-26,Notebook,Stationery,4,50
+2026-11-26,Pen Pack,Stationery,1,60
+2026-11-26,Candles Pack,Household,1,30
+2026-11-26,Matchbox,Household,21,3
+2026-11-27,Basmati Rice 5kg,Grocery,1,620
+2026-11-27,Sunflower Oil 1L,Grocery,7,145
+2026-11-27,Sugar 1kg,Grocery,6,48
+2026-11-27,Tata Salt 1kg,Grocery,8,28
+2026-11-27,Tea Powder 500g,Grocery,3,260
+2026-11-27,Maggi Noodles Pack,Snacks,1,14
+2026-11-27,Lays Chips,Snacks,8,20
+2026-11-27,Parle-G Biscuit,Snacks,6,10
+2026-11-27,Good Day Biscuit,Snacks,4,30
+2026-11-27,Paneer 200g,Dairy,1,90
+2026-11-27,Curd 400g,Dairy,1,40
+2026-11-27,Frooti 600ml,Beverages,5,35
+2026-11-27,Bisleri Water 1L,Beverages,14,20
+2026-11-27,Red Bull,Beverages,1,125
+2026-11-27,Dettol Soap,Personal Care,3,45
+2026-11-27,Colgate Toothpaste,Personal Care,1,95
+2026-11-27,Head & Shoulders,Personal Care,2,190
+2026-11-27,Surf Excel 1kg,Household,1,130
+2026-11-27,Harpic Cleaner,Household,3,95
+2026-11-27,Notebook,Stationery,1,50
+2026-11-27,Pen Pack,Stationery,1,60
+2026-11-27,Candles Pack,Household,1,30
+2026-11-27,Matchbox,Household,19,3
+2026-11-28,Basmati Rice 5kg,Grocery,3,620
+2026-11-28,Aashirvaad Atta 10kg,Grocery,3,480
+2026-11-28,Sunflower Oil 1L,Grocery,6,145
+2026-11-28,Sugar 1kg,Grocery,6,48
+2026-11-28,Tata Salt 1kg,Grocery,15,28
+2026-11-28,Tea Powder 500g,Grocery,2,260
+2026-11-28,Maggi Noodles Pack,Snacks,14,14
+2026-11-28,Lays Chips,Snacks,8,20
+2026-11-28,Amul Milk 1L,Dairy,14,66
+2026-11-28,Amul Butter 100g,Dairy,4,58
+2026-11-28,Paneer 200g,Dairy,2,90
+2026-11-28,Coca-Cola 750ml,Beverages,10,40
+2026-11-28,Frooti 600ml,Beverages,4,35
+2026-11-28,Bisleri Water 1L,Beverages,16,20
+2026-11-28,Red Bull,Beverages,3,125
+2026-11-28,Colgate Toothpaste,Personal Care,3,95
+2026-11-28,Head & Shoulders,Personal Care,2,190
+2026-11-28,Surf Excel 1kg,Household,3,130
+2026-11-28,Vim Dishwash,Household,8,40
+2026-11-28,Harpic Cleaner,Household,4,95
+2026-11-28,Pen Pack,Stationery,4,60
+2026-11-28,Candles Pack,Household,2,30
+2026-11-28,Matchbox,Household,25,3
+2026-11-29,Basmati Rice 5kg,Grocery,6,620
+2026-11-29,Aashirvaad Atta 10kg,Grocery,3,480
+2026-11-29,Toor Dal 1kg,Grocery,4,160
+2026-11-29,Sunflower Oil 1L,Grocery,6,145
+2026-11-29,Sugar 1kg,Grocery,11,48
+2026-11-29,Tata Salt 1kg,Grocery,16,28
+2026-11-29,Tea Powder 500g,Grocery,3,260
+2026-11-29,Maggi Noodles Pack,Snacks,28,14
+2026-11-29,Parle-G Biscuit,Snacks,29,10
+2026-11-29,Good Day Biscuit,Snacks,6,30
+2026-11-29,Kurkure,Snacks,11,20
+2026-11-29,Amul Milk 1L,Dairy,4,66
+2026-11-29,Paneer 200g,Dairy,2,90
+2026-11-29,Curd 400g,Dairy,2,40
+2026-11-29,Coca-Cola 750ml,Beverages,10,40
+2026-11-29,Bisleri Water 1L,Beverages,2,20
+2026-11-29,Red Bull,Beverages,2,125
+2026-11-29,Dettol Soap,Personal Care,3,45
+2026-11-29,Colgate Toothpaste,Personal Care,2,95
+2026-11-29,Head & Shoulders,Personal Care,2,190
+2026-11-29,Surf Excel 1kg,Household,2,130
+2026-11-29,Vim Dishwash,Household,2,40
+2026-11-29,Harpic Cleaner,Household,3,95
+2026-11-29,Candles Pack,Household,2,30
+2026-11-29,Matchbox,Household,32,3
